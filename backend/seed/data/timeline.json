@@ -1,0 +1,7 @@
+[
+  {"title": "Vedic Origins of Surgical Healing", "year_start": -1500, "year_end": -1000, "era": "Vedic", "description": "Early references to surgical healing, prosthetics, and Ashwini Kumaras in Rigveda and Atharvaveda."},
+  {"title": "Teaching Tradition of Acharya Sushruta in Kashi", "year_start": -600, "year_end": -500, "era": "Classical", "description": "Sushruta systematizes Shalya Tantra, 101 Yantras, 20 Shastras, and reconstructive surgery."},
+  {"title": "Nagarjuna's Redaction of Sushruta Samhita", "year_start": 100, "year_end": 300, "era": "Classical", "description": "Compilation and addition of the Uttara Tantra."},
+  {"title": "Dalhana's Nibandhasangraha Commentary", "year_start": 1100, "year_end": 1200, "era": "Medieval", "description": "Comprehensive commentary clarifying surgical terminology and instruments."},
+  {"title": "Kaviraj Kunja Lal Bhishagratna's English Translation", "year_start": 1907, "year_end": 1916, "era": "Colonial", "description": "First complete English translation of Sushruta Samhita with illustrated instrument plates."}
+]

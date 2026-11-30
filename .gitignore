@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Scratch / Extracted / Notes
+New Section 1.one
+SUSHRUTA_extracted.txt
+docx_extract/

@@ -1,0 +1,157 @@
+\documentclass[10.5pt,a4paper]{article}
+
+\usepackage[top=0.55in, bottom=0.55in, left=0.7in, right=0.7in]{geometry}
+\usepackage{mathptmx} % Times New Roman
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usetikzlibrary{positioning, shapes.geometric, arrows.meta}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\titleformat{\section}{\normalfont\fontsize{11}{13}\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+
+\newcommand{\rvceheader}{
+    \begin{center}
+        {\fontsize{12}{14}\selectfont \textbf{RV College of Engineering\textsuperscript{\textregistered}, Bengaluru -- 59}} \\[2pt]
+        {\fontsize{11}{13}\selectfont \textbf{Department of Information Science and Engineering}} \\[2pt]
+        {\fontsize{11}{13}\selectfont \textbf{DATABASE MANAGEMENT SYSTEMS (CD252IA)}}
+    \end{center}
+}
+
+\newcommand{\teamtable}{
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabular}{|p{1.8cm}|p{5.5cm}|p{8.0cm}|}
+        \hline
+        \textbf{TITLE} & \multicolumn{2}{p{13.9cm}|}{\textbf{SUSHRUTA -- A Digital Knowledge \& Research Explorer for Shalya Tantra}} \\
+        \hline
+        \multirow{3}{*}{\textbf{TEAM}} & \textbf{USN} & \textbf{Student Name} \\
+        \cline{2-3}
+         & 1RV24IS138 & Tentan M S \\
+        \cline{2-3}
+         & 1RV25IS407 & Pradeep H S \\
+        \hline
+    \end{tabular}
+}
+
+\begin{document}
+
+% ==================== PAGE 1: SRS ====================
+\rvceheader
+\begin{center}
+    {\fontsize{13}{15}\selectfont \textbf{\underline{Software Requirement Specification}}}
+\end{center}
+\vspace{2pt}
+\teamtable
+
+\section{Hardware Requirement Specification}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+    \item \textbf{Processor:} Intel Core i5 / AMD Ryzen 5 (64-bit, 2.4 GHz or higher)
+    \item \textbf{Memory (RAM):} Minimum 8 GB (16 GB recommended for 3D WebGL rendering and local build)
+    \item \textbf{Storage:} 2 GB free SSD space (for Python/Node environments, SQLite DB, and 86+ Wikimedia archival assets)
+    \item \textbf{Display:} 1366$\times$768 or higher resolution with WebGL 2.0 compatible GPU for Three.js 3D visualization
+\end{itemize}
+
+\section{Software Requirement Specification}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+    \item \textbf{Operating System:} Windows 10/11, Linux (Ubuntu 22.04+), or macOS
+    \item \textbf{Frontend Stack:} React 19, TypeScript, Vite 8, Tailwind CSS, TanStack Query, React Router, Three.js / React Three Fiber
+    \item \textbf{Backend Stack:} Python 3.12, FastAPI, Uvicorn, SQLAlchemy 2.0, Pydantic v2
+    \item \textbf{Database:} SQLite 3 (development) / PostgreSQL 15+ (production), JSON document manifests
+    \item \textbf{Browser:} Google Chrome, Microsoft Edge, or Mozilla Firefox (latest with WebGL enabled)
+\end{itemize}
+
+\section{Functional Requirements}
+\begin{enumerate}[leftmargin=*, nosep, topsep=2pt]
+    \item \textbf{Grantha \& Manuscript Library:} Hierarchical browsing of 11 classical texts (\textit{Sushruta Samhita} 6 \textit{Sthanas}, 24 \textit{Adhyayas}), \textit{Shlokas} with \textit{Padaccheda}, \textit{Anvaya}, \textit{Dalhana/Gayadasa} commentaries, personal notes, and a 26-folio digitized Manuscript Explorer.
+    \item \textbf{3D Surgical Instrument & Procedure Explorer:} Interactive 3D viewer for \textit{Yantras} and \textit{Shastras} (Tamra/Steel/Loha finishes), side-by-side comparison (\texttt{/instruments/compare}), and animated 3D \textit{Ashtavidha Shastra Karma} simulations.
+    \item \textbf{Clinical & Botanical Encyclopedia:} Searchable \textit{Vyadhi} (disease) profiles, medicinal \textit{Dravya} monographs, and \textit{Nasa Sandhana} (5-stage historical rhinoplasty) walkthroughs.
+    \item \textbf{Acharya Lineage, Heritage Atlas & DBMS Graph:} Sage biographies (\texttt{/acharyas}), interactive Indian origin map (\texttt{/heritage}), and live M:M entity-relationship explorer (\texttt{/relations}).
+    \item \textbf{Global Search & Bookmarks:} Cross-entity full-text search (\texttt{/api/search}) and user bookmarking/collections.
+\end{enumerate}
+
+\section{Non-Functional Requirements}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+    \item \textbf{Performance:} Sub-200 ms REST API response times via indexed SQLite/PostgreSQL queries and TanStack Query client caching.
+    \item \textbf{Data Integrity:} Normalized 36-table schema enforcing foreign-key constraints, cascading deletes, and ACID transactions.
+    \item \textbf{Usability & Accessibility:} Responsive saffron-teal-cream academic UI with Devanagari typography and WebGL error boundaries.
+    \item \textbf{Academic Ethics:} Explicit educational disclaimers and transparent Wikimedia Commons / PubMed / CTRI source attribution.
+\end{itemize}
+
+\newpage
+
+% ==================== PAGE 2: ER DIAGRAM & SCHEMA ====================
+\rvceheader
+\vspace{4pt}
+\teamtable
+\begin{center}
+    \vspace{4pt}
+    {\fontsize{13}{15}\selectfont \textbf{\underline{Entity Relationship Diagram and Schema}}}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[
+    entity/.style={rectangle, draw=black, thick, fill=gray!8, minimum width=2.4cm, minimum height=0.65cm, font=\scriptsize\bfseries, align=center},
+    rel/.style={diamond, draw=black, aspect=2.2, inner sep=1pt, font=\tiny, align=center},
+    >=Stealth, node distance=1.1cm and 1.4cm
+]
+    % Core Central Entities
+    \node[entity] (proc) {PROCEDURES};
+    \node[entity, left=2.0cm of proc] (inst) {INSTRUMENTS};
+    \node[entity, right=2.0cm of proc] (dis) {DISEASES};
+    \node[entity, below=1.5cm of proc] (med) {MEDICINES};
+    \node[entity, above=1.3cm of proc] (step) {PROCEDURE\_STEPS};
+
+    % Textual Hierarchy
+    \node[entity, above=1.3cm of inst] (text) {CLASSICAL\_TEXTS};
+    \node[entity, left=1.4cm of text] (sthana) {STHANAS};
+    \node[entity, below=1.1cm of sthana] (adhyaya) {ADHYAYAS};
+    \node[entity, below=1.1cm of adhyaya] (shloka) {SHLOKAS};
+
+    % Right side: Research, Acharyas, Users
+    \node[entity, above=1.3cm of dis] (res) {RESEARCH\_PAPERS};
+    \node[entity, right=1.3cm of res] (ach) {ACHARYAS};
+    \node[entity, below=1.1cm of ach] (tl) {TIMELINE\_EVENTS};
+    \node[entity, below=1.5cm of dis] (user) {USERS};
+
+    % Relationships
+    \draw[thick] (inst) -- node[above, font=\tiny] {M:N} (proc);
+    \draw[thick] (proc) -- node[above, font=\tiny] {M:N} (dis);
+    \draw[thick] (proc) -- node[right, font=\tiny] {M:N} (med);
+    \draw[thick] (dis) -- node[below right, font=\tiny] {M:N} (med);
+    \draw[thick] (inst) |- node[near end, below, font=\tiny] {M:N} (dis);
+    \draw[thick] (proc) -- node[right, font=\tiny] {1:N} (step);
+
+    \draw[thick] (text) -- node[above, font=\tiny] {1:N} (sthana);
+    \draw[thick] (sthana) -- node[left, font=\tiny] {1:N} (adhyaya);
+    \draw[thick] (adhyaya) -- node[left, font=\tiny] {1:N} (shloka);
+
+    \draw[thick] (res) -- node[right, font=\tiny] {M:N} (dis);
+    \draw[thick] (ach) -- node[right, font=\tiny] {1:N} (tl);
+    \draw[thick] (user) -- node[right, font=\tiny] {1:N (Bookmarks)} (dis);
+\end{tikzpicture}
+\end{center}
+
+\vspace{4pt}
+\textbf{\normalsize Relational Schema (36 Normalized Tables -- Key Relations):}
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt, itemsep=1.5pt]
+    \scriptsize
+    \item \textbf{classical\_texts}(\underline{id}, name, author, period, description, image\_url) $\rightarrow$ \textbf{sthanas}(\underline{id}, \textit{text\_id}, name, sort\_order) $\rightarrow$ \textbf{adhyayas}(\underline{id}, \textit{sthana\_id}, number, name, topic\_summary) $\rightarrow$ \textbf{shlokas}(\underline{id}, \textit{adhyaya\_id}, verse\_number, sanskrit\_text, transliteration, word\_meanings, translation\_en, translation\_hi, commentary)
+    \item \textbf{instruments}(\underline{id}, name, sanskrit\_name, type, category, material, dimensions, shape, modern\_equivalent, uses, image\_url, model\_3d\_url)
+    \item \textbf{procedures}(\underline{id}, name, sanskrit\_name, type, description, indications, contraindications, historical\_context, modern\_comparison, image\_url)
+    \item \textbf{procedure\_steps}(\underline{id}, \textit{procedure\_id}, step\_number, title, description, image\_url)
+    \item \textbf{diseases}(\underline{id}, \textit{category\_id}, sanskrit\_name, english\_name, nirukti, nidana, samprapti, rupa, bheda, chikitsa, modern\_correlation, sadhya\_asadhyata, image\_url)
+    \item \textbf{medicines}(\underline{id}, sanskrit\_name, botanical\_name, family, english\_name, rasa, guna, virya, vipaka, karma, classical\_uses, habitat, image\_url)
+    \item \textbf{acharyas}(\underline{id}, name, sanskrit\_name, period, birthplace, region, guru\_lineage, contributions, techniques, image\_url) $\rightarrow$ \textbf{timeline\_events}(\underline{id}, \textit{acharya\_id}, title, era, year\_start, location)
+    \item \textbf{research\_papers}(\underline{id}, title, authors, journal, year, doi, abstract, source, url, evidence\_grade)
+    \item \textbf{M:M Junctions:} \texttt{instrument\_procedures}(\underline{\textit{instrument\_id, procedure\_id}}), \texttt{disease\_instruments}(\underline{\textit{disease\_id, instrument\_id}}), \texttt{disease\_procedures}(\underline{\textit{disease\_id, procedure\_id}}), \texttt{disease\_medicines}(\underline{\textit{disease\_id, medicine\_id}}), \texttt{procedure\_medicines}(\underline{\textit{procedure\_id, medicine\_id}}), \texttt{research\_diseases}(\underline{\textit{paper\_id, disease\_id}}), \texttt{research\_topics}(\underline{\textit{paper\_id, topic\_id}}).
+    \item \textbf{User, Anatomy \& Media:} \texttt{users}, \texttt{bookmarks}, \texttt{collections}, \texttt{collection\_items}, \texttt{recent\_views}, \texttt{categories}, \texttt{topics}, \texttt{anatomy\_systems}, \texttt{anatomy\_structures}, \texttt{marma\_points}, \texttt{formulations}, \texttt{media\_items}.
+\end{itemize}
+
+\end{document}

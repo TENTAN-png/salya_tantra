@@ -1,0 +1,79 @@
+{
+  "skin": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/501_Structure_of_the_skin.jpg",
+    "title": "Layers of the skin",
+    "credit": "OpenStax College",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:501_Structure_of_the_skin.jpg",
+    "category": "Educational illustrations"
+  },
+  "ulcer": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ulcers%2C_fissures%2C_and_erosions.svg",
+    "title": "Skin ulcer, fissure and erosion compared",
+    "credit": "Madhero88",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ulcers%2C_fissures%2C_and_erosions.svg",
+    "category": "Educational illustrations"
+  },
+  "fracture": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/613_Stages_of_Fracture_Repair.jpg",
+    "title": "Stages of fracture repair",
+    "credit": "OpenStax College",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:613_Stages_of_Fracture_Repair.jpg",
+    "category": "Educational illustrations"
+  },
+  "fistula": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fistula_%26_Abscss_diag_01.png",
+    "title": "Anal fistula and perianal abscess anatomy",
+    "credit": "\u53f0\u5317\u6d3e\u5927\u661f, after Armin K\u00fcbelbeck",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fistula_%26_Abscss_diag_01.png",
+    "category": "Educational illustrations"
+  },
+  "piles": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/8/86/20230511113741%21Internal_and_external_hemorrhoids.png",
+    "title": "Internal and external haemorrhoids",
+    "credit": "WikipedianProlific and Mikael H\u00e4ggstr\u00f6m",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Internal_and_external_hemorrhoids.png",
+    "category": "Educational illustrations"
+  },
+  "fissure": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Analfissur.svg",
+    "title": "Anal fissure",
+    "credit": "Armin K\u00fcbelbeck",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Analfissur.svg",
+    "category": "Educational illustrations"
+  },
+  "gi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2402_Layers_of_the_Gastrointestinal_Tract.jpg",
+    "title": "Layers of the gastrointestinal tract",
+    "credit": "OpenStax College",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2402_Layers_of_the_Gastrointestinal_Tract.jpg",
+    "category": "Educational illustrations"
+  },
+  "stones": {
+    "url": "https://www.niddk.nih.gov/media-assets/17638/N00498-H.jpg",
+    "title": "Stones in the kidney, ureter and bladder",
+    "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+    "source_page": "https://www.niddk.nih.gov/news/media-library/17638",
+    "category": "Educational illustrations"
+  },
+  "urinary": {
+    "url": "https://www.niddk.nih.gov/media-assets/17770/N00715-H_thumbnail.jpg",
+    "title": "Kidneys, ureters, bladder and urethra",
+    "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+    "source_page": "https://www.niddk.nih.gov/news/media-library/17770",
+    "category": "Educational illustrations"
+  },
+  "repair": {
+    "url": "https://openstax.org/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/da4d780e9cc4c8b1f7e1dbe6cf65ccd78a32846f",
+    "title": "Tissue healing across three stages",
+    "credit": "OpenStax, Anatomy and Physiology 2e, Figure 4.21",
+    "source_page": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging",
+    "category": "Educational illustrations"
+  }
+}

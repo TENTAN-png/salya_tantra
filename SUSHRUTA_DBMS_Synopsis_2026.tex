@@ -1,0 +1,72 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[top=0.6in, bottom=0.6in, left=0.75in, right=0.75in]{geometry}
+\usepackage{mathptmx} % Times New Roman font
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\titleformat{\section}{\normalfont\fontsize{11}{13}\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{8pt}{2pt}
+
+\begin{document}
+
+\begin{center}
+    {\fontsize{12}{14}\selectfont \textbf{RV College of Engineering\textsuperscript{\textregistered}, Bengaluru -- 59}} \\[2pt]
+    {\fontsize{11.5}{14}\selectfont \textbf{Department of Information Science and Engineering}} \\[2pt]
+    {\fontsize{11.5}{14}\selectfont \textbf{Database Management Systems (CD252IA)}} \\[6pt]
+    {\fontsize{13}{15}\selectfont \textbf{\underline{Synopsis}}}
+\end{center}
+
+\vspace{4pt}
+
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{|p{1.8cm}|p{5.5cm}|p{7.8cm}|}
+    \hline
+    \textbf{TITLE} & \multicolumn{2}{p{13.7cm}|}{\textbf{SUSHRUTA -- A Digital Knowledge \& Research Explorer for Shalya Tantra}} \\
+    \hline
+    \multirow{2}{*}{\textbf{TEAM}} & \textbf{USN} & \textbf{Student Name} \\
+    \cline{2-3}
+     & 1RV24IS138 & Tentan M S \\
+    \cline{2-3}
+     & 1RV25IS407 & Pradeep H S \\
+    \hline
+\end{tabular}
+
+\section{Introduction}
+\textbf{SUSHRUTA} is a full-stack digital knowledge repository, encyclopedia, and research explorer dedicated to \textbf{Shalya Tantra} (the classical surgical branch of Ayurveda rooted in the \textit{Sushruta Samhita}). Built with a \textbf{FastAPI + SQLAlchemy} backend and a \textbf{React 19 + TypeScript + Three.js} frontend, the platform unifies classical Sanskrit surgical literature (6 \textit{Sthanas}, 24 \textit{Adhyayas}, \textit{Shlokas} with \textit{Padaccheda}, \textit{Anvaya}, and \textit{Dalhana/Gayadasa} commentaries), 101 \textit{Yantras} and 20 \textit{Shastras} with interactive 3D reconstructions, \textit{Ashtavidha Shastra Karma} procedures, \textit{Vyadhi} pathology, medicinal \textit{Dravyas}, historical \textit{Acharyas}, and modern AYUSH/PubMed/CTRI research into a single interconnected relational database.
+
+\section{Existing System}
+Classical surgical knowledge is currently scattered across physical textbooks, scanned PDFs, and isolated websites without cross-referencing between instruments, diseases, procedures, and verses. Existing portals lack normalized entity relationships, preventing users from tracing how a specific \textit{Shastra} connects to a surgical procedure, disease, or botanical \textit{Dravya}, and offer only static 2D drawings without interactive 3D inspection or kinetic simulations.
+
+\section{Proposed System}
+SUSHRUTA provides a normalized 36-table RDBMS schema connecting \textit{Classical Texts $\rightarrow$ Sthanas $\rightarrow$ Adhyayas $\rightarrow$ Shlokas}, \textit{Procedures $\leftrightarrow$ Instruments $\leftrightarrow$ Diseases $\leftrightarrow$ Medicines}, \textit{Acharyas $\leftrightarrow$ Timeline Events}, and \textit{Research Papers} via foreign keys and many-to-many (M:M) junction tables. Unlike existing static sites, it features real-time \textbf{Three.js} 3D instrument and procedure simulations, 86+ verified Wikimedia Commons / Wellcome Collection archival images, global cross-entity search, side-by-side instrument comparison, an interactive \textbf{DBMS Relation Graph} (\texttt{/relations}), and an \textbf{Indian Geographical Heritage Atlas} (\texttt{/heritage}).
+
+\section{Relational Database Structure}
+The database comprises \textbf{36 normalized tables} (SQLAlchemy 2.0 / SQLite dev, PostgreSQL-ready):
+\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+    \item \textbf{Core Entities:} \texttt{users}, \texttt{categories}, \texttt{topics}, \texttt{classical\_texts}, \texttt{sthanas}, \texttt{adhyayas}, \texttt{shlokas}, \texttt{instruments}, \texttt{instrument\_images}, \texttt{procedures}, \texttt{procedure\_steps}, \texttt{diseases}, \texttt{disease\_categories}, \texttt{medicines}, \texttt{formulations}, \texttt{acharyas}, \texttt{timeline\_events}, \texttt{anatomy\_systems}, \texttt{anatomy\_structures}, \texttt{marma\_points}, \texttt{research\_papers}, \texttt{media\_items}.
+    \item \textbf{User \& Activity Tables:} \texttt{bookmarks}, \texttt{collections}, \texttt{collection\_items}, \texttt{recent\_views}.
+    \item \textbf{M:M Junction Tables:} \texttt{instrument\_procedures}, \texttt{disease\_instruments}, \texttt{disease\_medicines}, \texttt{disease\_procedures}, \texttt{procedure\_medicines}, \texttt{research\_topics}, \texttt{research\_diseases}, \texttt{topic\_relationships}, \texttt{topic\_references}.
+\end{itemize}
+
+\section{RDBMS / NoSQL Integration}
+The RDBMS layer (SQLite / PostgreSQL) stores all strongly typed, normalized entities, foreign-key hierarchies, M:M clinical relationships, and user authentication/bookmarks with ACID integrity. Semi-structured and variable-schema attributes---such as disease subtype arrays (\texttt{bheda} JSON column in \texttt{diseases}), regional plant name dictionaries (\texttt{regional\_names} JSON in \texttt{medicines}), formulation ingredient lists (\texttt{ingredients} JSON in \texttt{formulations}), and Wikimedia Commons image manifests (\texttt{wikimedia\_images.json}, \texttt{procedure\_images.json})---are maintained as JSON documents alongside client-side \texttt{localStorage} study notes, seamlessly joined with RDBMS records at the FastAPI serialization layer.
+
+\section{Societal Concern}
+The project preserves endangered palm-leaf and birch-bark indigenous surgical heritage (\textit{Sushruta Samhita}, \textit{Bower Manuscript}) in an open academic format, while enforcing explicit educational disclaimers and transparently separating classical textual attribution from modern peer-reviewed clinical evidence (PubMed/CTRI/AYUSH).
+
+\section{Innovative Experiment}
+\begin{enumerate}[leftmargin=*, nosep, topsep=2pt]
+    \item \textbf{Procedural 3D WebGL Reconstruction \& Kinetic Simulation:} Uses Three.js / React Three Fiber for classical \textit{Yantras}/\textit{Shastras} and animated \textit{Ashtavidha Shastra Karmas}.
+    \item \textbf{Interactive DBMS Knowledge Graph \& Heritage Atlas:} Visualizes live M:M SQL joins (\texttt{/relations}) and maps \textit{Acharya} origins across India (\texttt{/heritage}).
+    \item \textbf{Automated Archival Media Pipeline:} Queries Wikimedia Commons APIs to curate, attribute, and cache verified manuscript folios and botanical plates.
+\end{enumerate}
+
+\end{document}

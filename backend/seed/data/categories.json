@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Foundations of Shalya Tantra",
+    "slug": "foundations-of-shalya-tantra",
+    "description": "Core definitions, etymology, scope, superiority among Ashtanga Ayurveda, and foundational surgical philosophy expounded by Acharya Sushruta.",
+    "icon": "BookOpen",
+    "sort_order": 1,
+    "image_url": "/images/categories/foundations.svg"
+  },
+  {
+    "name": "Trividha Karma (Triphasic Surgery)",
+    "slug": "trividha-karma",
+    "description": "Pre-operative (Purvakarma), operative (Pradhanakarma), and post-operative (Paschatkarma) surgical workflow principles.",
+    "icon": "GitBranch",
+    "sort_order": 2,
+    "image_url": "/images/categories/trividha-karma.svg"
+  },
+  {
+    "name": "Ashtavidha Shastra Karma",
+    "slug": "ashtavidha-shastra-karma",
+    "description": "The eight classical surgical procedures: Chedana, Bhedana, Lekhana, Vedhana, Eshana, Aharana, Visravana, and Seevana.",
+    "icon": "Scissors",
+    "sort_order": 3,
+    "image_url": "/images/categories/ashtavidha.svg"
+  },
+  {
+    "name": "Yantra Vigyana (Blunt Instruments)",
+    "slug": "yantra-vigyana",
+    "description": "Six categories of blunt surgical instruments (101 Yantras) designed on animal and bird morphologies for foreign body extraction and exposure.",
+    "icon": "Wrench",
+    "sort_order": 4,
+    "image_url": "/images/categories/yantra.svg"
+  },
+  {
+    "name": "Shastra Vigyana (Sharp Instruments)",
+    "slug": "shastra-vigyana",
+    "description": "Twenty sharp metallic surgical instruments, their metallurgy, edge geometry (Dhara), tempering (Payana), and clinical indications.",
+    "icon": "Scalpel",
+    "sort_order": 5,
+    "image_url": "/images/categories/shastra.svg"
+  },
+  {
+    "name": "Anushastra & Parasurgical Methods",
+    "slug": "anushastra-parasurgical",
+    "description": "Non-metallic surgical substitutes and parasurgical therapies including Kshara Karma, Agnikarma, and Jalaukavacharana.",
+    "icon": "Flame",
+    "sort_order": 6,
+    "image_url": "/images/categories/anushastra.svg"
+  },
+  {
+    "name": "Vrana Vigyana & Shashti Upakrama",
+    "slug": "vrana-vigyana",
+    "description": "Pathology, classification, assessment, and the sixty comprehensive therapeutic measures for wound and ulcer management.",
+    "icon": "Bandage",
+    "sort_order": 7,
+    "image_url": "/images/categories/vrana.svg"
+  },
+  {
+    "name": "Sandhana Karma (Reconstructive Surgery)",
+    "slug": "sandhana-karma",
+    "description": "Ancient Indian plastic and reconstructive surgery including Nasa Sandhana (rhinoplasty), Karna Sandhana (otoplasty), and Oshtha Sandhana.",
+    "icon": "Sparkles",
+    "sort_order": 8,
+    "image_url": "/images/categories/sandhana.svg"
+  },
+  {
+    "name": "Ksharasutra & Anorectal Surgery",
+    "slug": "ksharasutra-anorectal",
+    "description": "Medicated alkaline seton therapy and Ayurvedic proctology for Bhagandara, Arsha, Parikartika, and Nadi Vrana.",
+    "icon": "Activity",
+    "sort_order": 9,
+    "image_url": "/images/categories/ksharasutra.svg"
+  },
+  {
+    "name": "Raktamokshana (Bloodletting)",
+    "slug": "raktamokshana",
+    "description": "Therapeutic bloodletting modalities including Jalaukavacharana, Siravyadha, Prachhanna, Shringa, and Alabu.",
+    "icon": "Droplet",
+    "sort_order": 10,
+    "image_url": "/images/categories/raktamokshana.svg"
+  },
+  {
+    "name": "Marma Sharira (Vital Points)",
+    "slug": "marma-sharira",
+    "description": "The 107 vital anatomical loci (Marmas), their structural classifications, trauma prognostics, and surgical safeguarding.",
+    "icon": "Crosshair",
+    "sort_order": 11,
+    "image_url": "/images/categories/marma.svg"
+  },
+  {
+    "name": "Bhagna & Asthi-Sandhi Chikitsa",
+    "slug": "bhagna-chikitsa",
+    "description": "Orthopaedic principles of fractures (Kanda Bhagna) and dislocations (Sandhimukta), reduction, immobilization, and rehabilitation.",
+    "icon": "Bone",
+    "sort_order": 12,
+    "image_url": "/images/categories/bhagna.svg"
+  },
+  {
+    "name": "Ashmari & Mutravaha Vikara",
+    "slug": "ashmari-mutravaha",
+    "description": "Urolithiasis, urinary retention (Mutraghata), and classical perineal lithotomy concepts in Sushruta Samhita.",
+    "icon": "ShieldAlert",
+    "sort_order": 13,
+    "image_url": "/images/categories/ashmari.svg"
+  },
+  {
+    "name": "Granthi, Arbuda & Vidradhi",
+    "slug": "granthi-arbuda-vidradhi",
+    "description": "Ayurvedic surgical oncology, cystic swellings, lymphadenopathy (Apachi), goitre (Galaganda), and acute abscesses (Vidradhi).",
+    "icon": "Microscope",
+    "sort_order": 14,
+    "image_url": "/images/categories/granthi.svg"
+  },
+  {
+    "name": "Bandhana & Vranitagara (Dressing & Ward)",
+    "slug": "bandhana-vranitagara",
+    "description": "Fourteen types of bandaging techniques, suture materials, aseptic fumigation (Dhupana), and surgical ward design.",
+    "icon": "Layers",
+    "sort_order": 15,
+    "image_url": "/images/categories/bandhana.svg"
+  },
+  {
+    "name": "Yogya Vidhi (Surgical Simulation)",
+    "slug": "yogya-vidhi",
+    "description": "Sushruta's pioneering experimental surgical training models on fruits, leather bags, lotus stalks, and cadaveric dissection.",
+    "icon": "GraduationCap",
+    "sort_order": 16,
+    "image_url": "/images/categories/yogya.svg"
+  },
+  {
+    "name": "Shalya Dravyaguna & Formulations",
+    "slug": "shalya-dravyaguna",
+    "description": "Surgical pharmacology including Vrana Shodhana, Vrana Ropana, Raktastambhana, and Shothahara medicinal plants and formulations.",
+    "icon": "Leaf",
+    "sort_order": 17,
+    "image_url": "/images/categories/dravyaguna.svg"
+  },
+  {
+    "name": "Shad Kriyakala & Surgical Pathology",
+    "slug": "shad-kriyakala",
+    "description": "The six progressive stages of pathogenesis (Sanchaya to Bheda) and Shopha (inflammation) stages (Ama, Pachyamana, Pakva).",
+    "icon": "TrendingUp",
+    "sort_order": 18,
+    "image_url": "/images/categories/kriyakala.svg"
+  },
+  {
+    "name": "Shalya Anesthesia & Pain Concepts",
+    "slug": "shalya-anesthesia",
+    "description": "Historical pain modulation using Madya (wine), Sanjna-sthana, Bhojana-purva precautions, and post-operative analgesia.",
+    "icon": "HeartPulse",
+    "sort_order": 19,
+    "image_url": "/images/categories/anesthesia.svg"
+  },
+  {
+    "name": "History & Contemporary Evidence",
+    "slug": "history-contemporary-evidence",
+    "description": "Historical evolution of Shalya Tantra from Vedic roots to modern AYUSH integrative surgical research and clinical trials.",
+    "icon": "History",
+    "sort_order": 20,
+    "image_url": "/images/categories/history.svg"
+  }
+]

@@ -1,0 +1,1319 @@
+[
+  {
+    "slug": "haridra",
+    "name": "Haridra",
+    "english": "Turmeric",
+    "kind": "Plant",
+    "taxon": "Curcuma longa",
+    "family": "Zingiberaceae",
+    "hindi": "Haldi",
+    "kannada": "Arishina",
+    "synonyms": "Nisha, Kanchani",
+    "otherNames": {
+      "Tamil": "Manjal",
+      "Telugu": "Pasupu",
+      "Marathi": "Halad"
+    },
+    "parts": {
+      "Rhizome": "The aromatic underground stem is the principal dravya."
+    },
+    "identification": "Clumping herb with broad sheathing leaves and branched orange-yellow rhizomes.",
+    "habitat": "Warm, humid growing conditions with well-drained soil.",
+    "distribution": "Widely cultivated across southern, western and eastern India.",
+    "cultivation": "Indian government crop guidance identifies Telangana, Andhra Pradesh and Maharashtra among cultivation states.",
+    "regions": [
+      [
+        "Telangana",
+        78.5,
+        18.1
+      ],
+      [
+        "Maharashtra",
+        76.2,
+        19.7
+      ],
+      [
+        "Andhra Pradesh",
+        80.5,
+        16
+      ]
+    ],
+    "formulations": [
+      "Ksharasutra"
+    ],
+    "related": [
+      [
+        "Kshara Karma",
+        "kshara"
+      ],
+      [
+        "Jalaukavacharana",
+        "jalaukavacharana"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Sutrasthana 11 · Historical alkali therapy",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_11"
+      }
+    ],
+    "science": [
+      {
+        "label": "NCCIH · Current research on turmeric",
+        "url": "https://www.nccih.nih.gov/health/turmeric"
+      },
+      {
+        "label": "Indian plant protection directorate · Turmeric cultivation",
+        "url": "https://ppqs.gov.in/sites/default/files/ipm_pop-turmeric.pdf"
+      }
+    ],
+    "chemistry": "Curcuminoids, including curcumin, are characteristic constituents.",
+    "clinical": "Human research covers several non-surgical indications. NCCIH considers the evidence insufficient for definitive conclusions about turmeric or curcumin for health purposes.",
+    "safety": "Food turmeric and concentrated supplements have different exposure profiles.",
+    "toxicity": "",
+    "adverse": "Enhanced-bioavailability formulations have been associated with liver injury; oral products can cause gastrointestinal symptoms.",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Curcuma%20longa",
+    "photos": [
+      {
+        "id": "/images/archive/plants_0231971d65.jpg",
+        "url": "/images/archive/plants_0231971d65.jpg",
+        "title": "Curcuma longa roots",
+        "source": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "Key component of Ksharasutra coating; topical paste for Vrana healing and leech purification.",
+    "karma": "Vrana Shodhana, Vrana Ropana, Krimighna, Shothahara",
+    "properties": {
+      "rasa": "Tikta, Katu",
+      "guna": "Ruksha, Laghu",
+      "virya": "Ushna",
+      "vipaka": "Katu"
+    },
+    "pharmacology": "Curcumin is investigated for inflammatory pathways. Findings depend on preparation and bioavailability."
+  },
+  {
+    "slug": "nimba",
+    "name": "Nimba",
+    "english": "Neem",
+    "kind": "Plant",
+    "taxon": "Azadirachta indica",
+    "family": "Meliaceae",
+    "hindi": "Neem",
+    "kannada": "Bevu",
+    "synonyms": "Arishta, Picumarda",
+    "otherNames": {
+      "Tamil": "Vembu",
+      "Telugu": "Vepa"
+    },
+    "parts": {
+      "Leaves": "Traditional leaf preparations.",
+      "Bark": "A separately used plant part.",
+      "Seeds": "Source of neem oil; preparation matters."
+    },
+    "identification": "Tree with pinnate leaves made up of serrated leaflets, small white flowers, and olive-like drupes.",
+    "habitat": "Seasonally dry tropical environments; commonly planted near homes and roads.",
+    "distribution": "Widespread in India, especially in tropical and seasonally dry regions.",
+    "cultivation": "Commonly planted as a shade and multipurpose tree.",
+    "regions": [],
+    "formulations": [
+      "Traditional neem-leaf wound wash"
+    ],
+    "related": [
+      [
+        "Paschatkarma",
+        "paschatkarma"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Chikitsasthana 1 · Classical wound care",
+        "url": "https://www.vedicsamhita.in/ayurveda/susruta/4/1?lang=en"
+      }
+    ],
+    "science": [
+      {
+        "label": "PubMed · Review of neem limonoids",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37589457/"
+      }
+    ],
+    "chemistry": "Neem contains limonoids; azadirachtin is particularly associated with seed-derived products.",
+    "clinical": "",
+    "safety": "Leaf extracts and seed oil are distinct preparations. This profile does not establish safety for wound application.",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Azadirachta%20indica",
+    "photos": [
+      {
+        "id": "/images/archive/plants_d9e9ea6d2a.jpg",
+        "url": "/images/archive/plants_d9e9ea6d2a.jpg",
+        "title": "Azadirachta indica MHNT.BOT.2007.40.124",
+        "source": "https://commons.wikimedia.org/wiki/File:Azadirachta_indica_MHNT.BOT.2007.40.124.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_a65a8ec842.jpg",
+        "url": "/images/archive/plants_a65a8ec842.jpg",
+        "title": "Neem (Azadirachta indica) in Hyderabad W IMG 6976",
+        "source": "https://commons.wikimedia.org/wiki/File:Neem_(Azadirachta_indica)_in_Hyderabad_W_IMG_6976.jpg",
+        "license": "CC BY 3.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "The project’s classical catalog associates neem leaf preparations with Vrana Prakshalana (wound washing) and Dhupana.",
+    "karma": "Krimighna, Vrana Shodhana, Kandughna",
+    "properties": {
+      "rasa": "Tikta, Kashaya",
+      "guna": "Laghu, Ruksha",
+      "virya": "Sheeta",
+      "vipaka": "Katu"
+    },
+    "pharmacology": "Research on isolated neem limonoids includes cellular assays. This is distinct from evidence for a wound wash."
+  },
+  {
+    "slug": "apamarga",
+    "name": "Apamarga",
+    "english": "Prickly chaff flower",
+    "kind": "Plant",
+    "taxon": "Achyranthes aspera",
+    "family": "Amaranthaceae",
+    "hindi": "Chirchita",
+    "kannada": "Uttarani",
+    "synonyms": "Pratyakpushpi",
+    "otherNames": {},
+    "parts": {
+      "Whole plant": "Source material for the traditionally prepared Apamarga Kshara."
+    },
+    "identification": "Erect herb with opposite leaves and elongated spikes of small flowers; mature bracts readily catch on clothing.",
+    "habitat": "Waysides, disturbed soil and open ground.",
+    "distribution": "Recorded widely across India.",
+    "cultivation": "Often encountered as a spontaneous herb; no cultivation region is assigned here.",
+    "regions": [],
+    "formulations": [
+      "Apamarga Kshara",
+      "Ksharasutra"
+    ],
+    "related": [
+      [
+        "Kshara Karma",
+        "kshara"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Sutrasthana 11 · Alkali preparations",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_11"
+      }
+    ],
+    "science": [
+      {
+        "label": "PubMed · Review of Achyranthes phytochemistry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28347832/"
+      }
+    ],
+    "chemistry": "The genus review reports saponins and other metabolite classes. The plant and its traditional alkali are different preparations.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "The historical alkali preparation is caustic; its properties cannot be inferred from photographs of the unprocessed plant.",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Achyranthes%20aspera",
+    "photos": [
+      {
+        "id": "/images/archive/plants_5dad94fcc5.jpg",
+        "url": "/images/archive/plants_5dad94fcc5.jpg",
+        "title": "Achyranthes aspera1",
+        "source": "https://commons.wikimedia.org/wiki/File:Achyranthes_aspera1.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_c6181ace3e.jpg",
+        "url": "/images/archive/plants_c6181ace3e.jpg",
+        "title": "Achyranthes aspera JEG3510",
+        "source": "https://commons.wikimedia.org/wiki/File:Achyranthes_aspera_JEG3510.JPG",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_28a726963f.jpg",
+        "url": "/images/archive/plants_28a726963f.jpg",
+        "title": "Achyranthes aspera kz02",
+        "source": "https://commons.wikimedia.org/wiki/File:Achyranthes_aspera_kz02.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_eecc393e4b.jpg",
+        "url": "/images/archive/plants_eecc393e4b.jpg",
+        "title": "Achyranthes aspera kz03",
+        "source": "https://commons.wikimedia.org/wiki/File:Achyranthes_aspera_kz03.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "The classical materia medica associates this plant with Apamarga Kshara and links that preparation to Kshara Karma.",
+    "karma": "Kshara preparation, Chedana, Lekhana",
+    "properties": {
+      "rasa": "Katu, Tikta",
+      "guna": "Laghu, Ruksha, Tikshna",
+      "virya": "Ushna",
+      "vipaka": "Katu"
+    },
+    "pharmacology": "The review summarizes laboratory and animal studies; this profile has no verified clinical study of the raw plant for wound care."
+  },
+  {
+    "slug": "snuhi",
+    "name": "Snuhi",
+    "english": "Indian spurge tree",
+    "kind": "Plant",
+    "taxon": "Euphorbia neriifolia",
+    "family": "Euphorbiaceae",
+    "hindi": "Sehund",
+    "kannada": "Kalli",
+    "synonyms": "Vajri",
+    "otherNames": {},
+    "parts": {
+      "Latex": "Milky sap; the historically recorded dravya is distinct from the intact plant."
+    },
+    "identification": "Succulent shrub with angled branches, paired spines and leaves clustered towards branch tips.",
+    "habitat": "Sunny, dry or rocky sites; also grown as a living fence.",
+    "distribution": "Reported in western and central Indian landscapes and cultivated elsewhere.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Ksharasutra"
+    ],
+    "related": [
+      [
+        "Kshara Karma",
+        "kshara"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Sutrasthana 11 · Alkali therapy context",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_11"
+      }
+    ],
+    "science": [
+      {
+        "label": "PubMed · Ocular injury from Euphorbia sap",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19574703/"
+      }
+    ],
+    "chemistry": "",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "Euphorbia latex can injure eyes and irritate skin.",
+    "adverse": "A published case series documents keratouveitis after accidental eye exposure to Euphorbia sap; this is toxicity evidence.",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Euphorbia%20neriifolia",
+    "photos": [
+      {
+        "id": "/images/archive/plants_cc44d771fd.jpg",
+        "url": "/images/archive/plants_cc44d771fd.jpg",
+        "title": "At Jardin de Cactus 2022 005",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Jardin_de_Cactus_2022_005.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_837d2fb6d2.jpg",
+        "url": "/images/archive/plants_837d2fb6d2.jpg",
+        "title": "Euphorbia neriifolia in Krohn Conservatory",
+        "source": "https://commons.wikimedia.org/wiki/File:Euphorbia_neriifolia_in_Krohn_Conservatory.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_abd051915e.jpg",
+        "url": "/images/archive/plants_abd051915e.jpg",
+        "title": "Habitus of Euphorbia neriifolia",
+        "source": "https://commons.wikimedia.org/wiki/File:Habitus_of_Euphorbia_neriifolia.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_68428bd97b.jpg",
+        "url": "/images/archive/plants_68428bd97b.jpg",
+        "title": "Leaves of Euphorbia neriifolia",
+        "source": "https://commons.wikimedia.org/wiki/File:Leaves_of_Euphorbia_neriifolia.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "The project’s catalog identifies Snuhi latex as a traditional component of Ksharasutra.",
+    "karma": "Bhedana, Lekhana, Kshara binder",
+    "properties": {
+      "rasa": "Katu, Tikta",
+      "guna": "Laghu, Tikshna",
+      "virya": "Ushna",
+      "vipaka": "Katu"
+    }
+  },
+  {
+    "slug": "jati",
+    "name": "Jati",
+    "english": "Common jasmine",
+    "kind": "Plant",
+    "taxon": "Jasminum officinale",
+    "family": "Oleaceae",
+    "hindi": "Chameli",
+    "kannada": "Mallige",
+    "synonyms": "",
+    "otherNames": {},
+    "parts": {
+      "Leaves": "The traditional Jati ingredient is described in wound-care oils; verify the formulation’s botanical identity."
+    },
+    "identification": "Climbing shrub with opposite pinnate leaves and fragrant white star-shaped flowers.",
+    "habitat": "Himalayan habitats and cultivated gardens.",
+    "distribution": "Found or cultivated in parts of northern India. Regional names may refer to other jasmine species.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Jatyadi Taila",
+      "Jatyadi Ghrita"
+    ],
+    "related": [
+      [
+        "Paschatkarma",
+        "paschatkarma"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Chikitsasthana 1 · Classical wound care",
+        "url": "https://www.vedicsamhita.in/ayurveda/susruta/4/1?lang=en"
+      }
+    ],
+    "science": [
+      {
+        "label": "PMC · Analysis of Jasminum officinale flower oil",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11894382/"
+      }
+    ],
+    "chemistry": "Published flower-oil analysis reports benzyl acetate, benzyl alcohol and linalool; these data do not characterize Jatyadi Taila.",
+    "clinical": "",
+    "safety": "The botanical species used in named formulations can vary by source. Flower photographs do not identify a prepared oil.",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Jasminum%20officinale",
+    "photos": [
+      {
+        "id": "/images/archive/plants_570005b33b.jpg",
+        "url": "/images/archive/plants_570005b33b.jpg",
+        "title": "Jasminum officinale-IMG 3470",
+        "source": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale-IMG_3470.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_54648f96b4.jpg",
+        "url": "/images/archive/plants_54648f96b4.jpg",
+        "title": "Jasminum officinale (2464481307)",
+        "source": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale_(2464481307).jpg",
+        "license": "CC BY-SA 2.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_42e68ba264.jpg",
+        "url": "/images/archive/plants_42e68ba264.jpg",
+        "title": "Jasminum officinale (517634955)",
+        "source": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale_(517634955).jpg",
+        "license": "CC BY-SA 2.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "Jati is represented in the project’s wound-care formulations Jatyadi Taila and Jatyadi Ghrita.",
+    "karma": "Vrana Ropana, Vrana Shodhana",
+    "properties": {
+      "rasa": "Tikta, Kashaya",
+      "guna": "Laghu, Snigdha, Mridu",
+      "virya": "Ushna",
+      "vipaka": "Katu"
+    }
+  },
+  {
+    "slug": "guggulu",
+    "name": "Guggulu",
+    "english": "Indian bdellium",
+    "kind": "Plant",
+    "taxon": "Commiphora wightii",
+    "family": "Burseraceae",
+    "hindi": "Guggal",
+    "kannada": "Guggula",
+    "synonyms": "Guggula",
+    "otherNames": {},
+    "parts": {
+      "Oleo-gum-resin": "The resin exudate is the dravya; flowers, fruit and foliage identify the source plant."
+    },
+    "identification": "Thorny, branching shrub with small leaflets and resinous stems.",
+    "habitat": "Dry scrub and rocky terrain.",
+    "distribution": "Associated with arid western India, including Rajasthan and Gujarat.",
+    "cultivation": "Cultivation and conservation are distinct from wild occurrence. The map shows representative regions.",
+    "regions": [
+      [
+        "Rajasthan",
+        73.9,
+        26.3
+      ],
+      [
+        "Gujarat",
+        71.4,
+        23.5
+      ]
+    ],
+    "formulations": [
+      "Triphala Guggulu",
+      "Laksha Guggulu"
+    ],
+    "related": [],
+    "classical": [],
+    "science": [
+      {
+        "label": "Kew · Accepted name and distribution",
+        "url": "https://powo.science.kew.org/taxon/127856-1"
+      },
+      {
+        "label": "PubMed · Randomized guggulipid trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/"
+      }
+    ],
+    "chemistry": "Guggulsterones are studied constituents of resin extracts.",
+    "clinical": "A randomized trial evaluated guggulipid for cholesterol. That study does not establish a surgical or wound-care benefit.",
+    "safety": "",
+    "toxicity": "",
+    "adverse": "The trial reported hypersensitivity skin reactions in participants taking guggulipid.",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Commiphora%20wightii",
+    "photos": [
+      {
+        "id": "/images/archive/plants_ee248763d8.jpg",
+        "url": "/images/archive/plants_ee248763d8.jpg",
+        "title": "Commiphora-wightii-resin",
+        "source": "https://commons.wikimedia.org/wiki/File:Commiphora-wightii-resin.jpg",
+        "license": "CC BY-SA 2.5",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_02b5c9c7a7.jpg",
+        "url": "/images/archive/plants_02b5c9c7a7.jpg",
+        "title": "Commiphora wightii AK18",
+        "source": "https://commons.wikimedia.org/wiki/File:Commiphora_wightii_AK18.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_69c00176ce.jpg",
+        "url": "/images/archive/plants_69c00176ce.jpg",
+        "title": "Commiphora wightii AK2",
+        "source": "https://commons.wikimedia.org/wiki/File:Commiphora_wightii_AK2.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_46ccf1934a.jpg",
+        "url": "/images/archive/plants_46ccf1934a.jpg",
+        "title": "Commiphora wightii AK8",
+        "source": "https://commons.wikimedia.org/wiki/File:Commiphora_wightii_AK8.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "The traditional catalog relates resin-based formulations to Bhagna and postoperative care.",
+    "karma": "Bhagna Sandhanakara, Shothahara, Vedanasthapana",
+    "properties": {
+      "rasa": "Tikta, Katu, Kashaya",
+      "guna": "Laghu, Ruksha, Sukshma",
+      "virya": "Ushna",
+      "vipaka": "Katu"
+    }
+  },
+  {
+    "slug": "manjishtha",
+    "name": "Manjishtha",
+    "english": "Indian madder",
+    "kind": "Plant",
+    "taxon": "Rubia cordifolia",
+    "family": "Rubiaceae",
+    "hindi": "Manjistha",
+    "kannada": "Manjishte",
+    "synonyms": "",
+    "otherNames": {},
+    "parts": {
+      "Root": "The reddish root is the principal medicinal plant part."
+    },
+    "identification": "Scandent herb with rough stems and several leaves at each node; roots yield a red pigment.",
+    "habitat": "Scrub, thickets and forest margins.",
+    "distribution": "Occurs in the Himalayas and parts of peninsular India.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Traditional Manjishtha lepa"
+    ],
+    "related": [],
+    "classical": [
+      {
+        "label": "Chikitsasthana 1 · Classical wound care",
+        "url": "https://www.vedicsamhita.in/ayurveda/susruta/4/1?lang=en"
+      }
+    ],
+    "science": [
+      {
+        "label": "PubMed · Rubia root phytochemistry and toxicology review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27999402/"
+      }
+    ],
+    "chemistry": "Reported root constituents include anthraquinones, naphthoquinones and cyclic peptides.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Rubia%20cordifolia",
+    "photos": [
+      {
+        "id": "/images/archive/plants_133e2bb335.jpg",
+        "url": "/images/archive/plants_133e2bb335.jpg",
+        "title": "Rubia Cordifolia 13",
+        "source": "https://commons.wikimedia.org/wiki/File:Rubia_Cordifolia_13.JPG",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_768250441d.jpg",
+        "url": "/images/archive/plants_768250441d.jpg",
+        "title": "Rubia cordifolia",
+        "source": "https://commons.wikimedia.org/wiki/File:Rubia_cordifolia.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_bd582a7e5a.jpg",
+        "url": "/images/archive/plants_bd582a7e5a.jpg",
+        "title": "Rubia cordifolia - Indian Madder leaves at Periya 2018 (11)",
+        "source": "https://commons.wikimedia.org/wiki/File:Rubia_cordifolia_-_Indian_Madder_leaves_at_Periya_2018_(11).jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_f4020fecb3.jpg",
+        "url": "/images/archive/plants_f4020fecb3.jpg",
+        "title": "Rubia cordifolia - Indian Madder leaves at Periya 2018 (6)",
+        "source": "https://commons.wikimedia.org/wiki/File:Rubia_cordifolia_-_Indian_Madder_leaves_at_Periya_2018_(6).jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "The classical catalog associates Manjishtha with Vrana Ropana and topical lepa in the context of Bhagna.",
+    "karma": "Rakta Shodhana, Vrana Ropana, Sandhaniya",
+    "properties": {
+      "rasa": "Tikta, Kashaya, Madhura",
+      "guna": "Guru, Ruksha",
+      "virya": "Ushna",
+      "vipaka": "Katu"
+    },
+    "pharmacology": "Published reviews cover laboratory pharmacology and toxicology. Their results do not establish wound-healing efficacy in people."
+  },
+  {
+    "slug": "yashtimadhu",
+    "name": "Yashtimadhu",
+    "english": "Licorice",
+    "kind": "Plant",
+    "taxon": "Glycyrrhiza glabra",
+    "family": "Fabaceae",
+    "hindi": "Mulethi",
+    "kannada": "Atimadhura",
+    "synonyms": "Madhuka, Yashti",
+    "otherNames": {
+      "Tamil": "Atimaduram",
+      "Marathi": "Jeshtamadhu"
+    },
+    "parts": {
+      "Root": "Dried root and underground runners are the principal source of licorice."
+    },
+    "identification": "Perennial legume with pinnate leaves, pale violet flowers and narrow pods.",
+    "habitat": "Temperate to semi-arid habitats and cultivation.",
+    "distribution": "Northwestern cultivation is recorded in the project catalog; commercial supply can include imports.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Classical nasal dressing with Yashtimadhu"
+    ],
+    "related": [
+      [
+        "Nasa Sandhana",
+        "nasa-sandhana"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Sutrasthana 16 · Nasal reconstruction",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_16"
+      }
+    ],
+    "science": [
+      {
+        "label": "NCCIH · Licorice root evidence and risks",
+        "url": "https://www.nccih.nih.gov/health/licorice-root"
+      },
+      {
+        "label": "ICAR · Regional plant names",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/Geographical-Indications-of-Plant-Species-in-ITKs-in-Agriculture.pdf"
+      }
+    ],
+    "chemistry": "Glycyrrhizin is a defining constituent of regular licorice root.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "Glycyrrhizin can cause serious heart rhythm disturbances, especially with high or prolonged intake.",
+    "adverse": "",
+    "contraindications": "NCCIH flags heightened risk in people with hypertension or heart or kidney conditions.",
+    "interactions": "Interactions with corticosteroids have been reported.",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Glycyrrhiza%20glabra",
+    "photos": [
+      {
+        "id": "/images/archive/plants_95c77160ef.jpg",
+        "url": "/images/archive/plants_95c77160ef.jpg",
+        "title": "Glycyrrhiza glabra (liquorice), roots (SaatPilot)",
+        "source": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(liquorice),_roots_(SaatPilot).jpg",
+        "license": "CC BY 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_c9d3527ed8.jpg",
+        "url": "/images/archive/plants_c9d3527ed8.jpg",
+        "title": "Glycyrrhiza glabra kz01",
+        "source": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_kz01.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "The traditional description of Nasa Sandhana includes Yashtimadhu in a postoperative dressing.",
+    "karma": "Sandhaniya, Vrana Ropana, Raktastambhana",
+    "properties": {
+      "rasa": "Madhura",
+      "guna": "Guru, Snigdha",
+      "virya": "Sheeta",
+      "vipaka": "Madhura"
+    }
+  },
+  {
+    "slug": "tila",
+    "name": "Tila",
+    "english": "Sesame",
+    "kind": "Plant",
+    "taxon": "Sesamum indicum",
+    "family": "Pedaliaceae",
+    "hindi": "Til",
+    "kannada": "Ellu",
+    "synonyms": "",
+    "otherNames": {},
+    "parts": {
+      "Seeds": "The oilseed is the source of Tila Taila."
+    },
+    "identification": "Upright annual with tubular flowers and capsules containing many small seeds.",
+    "habitat": "Warm-season oilseed grown in cultivated fields.",
+    "distribution": "Cultivated in multiple Indian states; mapped photographs show individual observations.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Tila Taila",
+      "Jatyadi Taila"
+    ],
+    "related": [
+      [
+        "Nasa Sandhana",
+        "nasa-sandhana"
+      ],
+      [
+        "Paschatkarma",
+        "paschatkarma"
+      ]
+    ],
+    "classical": [
+      {
+        "label": "Sutrasthana 16 · Historical dressings",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_16"
+      }
+    ],
+    "science": [
+      {
+        "label": "FDA · Sesame as a major food allergen",
+        "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
+      },
+      {
+        "label": "PubMed · Review of sesame lignans",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33562414/"
+      }
+    ],
+    "chemistry": "Sesame seeds yield a fixed oil; the oil contains the characteristic lignans sesamin and sesamolin.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "Sesame is a recognized major food allergen.",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Sesamum%20indicum",
+    "photos": [
+      {
+        "id": "/images/archive/plants_a946a1c31a.jpg",
+        "url": "/images/archive/plants_a946a1c31a.jpg",
+        "title": "Sesamum indicum 13062014",
+        "source": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_13062014.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_d320eafd39.jpg",
+        "url": "/images/archive/plants_d320eafd39.jpg",
+        "title": "Sesamum indicum 1369",
+        "source": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_1369.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_62a6b86ee6.jpg",
+        "url": "/images/archive/plants_62a6b86ee6.jpg",
+        "title": "Sesamum indicum 7465",
+        "source": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_7465.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "Sesame oil appears as a carrier in traditional oils and in historical nasal reconstruction dressings.",
+    "karma": "Vrana Shodhana, Vrana Ropana, Vatahara",
+    "properties": {
+      "rasa": "Madhura, Kashaya, Tikta",
+      "guna": "Guru, Snigdha",
+      "virya": "Ushna",
+      "vipaka": "Madhura"
+    }
+  },
+  {
+    "slug": "amalaki",
+    "name": "Amalaki",
+    "english": "Indian gooseberry",
+    "kind": "Plant",
+    "taxon": "Phyllanthus emblica",
+    "family": "Phyllanthaceae",
+    "hindi": "Amla",
+    "kannada": "Nellikayi",
+    "synonyms": "Dhatri",
+    "otherNames": {
+      "Tamil": "Nelli"
+    },
+    "parts": {
+      "Fruit": "One of the three fruits in Triphala."
+    },
+    "identification": "Tree with rows of fine leaflets on short branchlets and round pale green fruits with shallow vertical grooves.",
+    "habitat": "Tropical and subtropical wooded habitats and orchards.",
+    "distribution": "Widespread in cultivation and recorded in multiple Indian regions.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Triphala"
+    ],
+    "related": [],
+    "classical": [],
+    "science": [
+      {
+        "label": "PMC · Triphala composition and research review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052535/"
+      }
+    ],
+    "chemistry": "The reviewed fruit contains ascorbic acid and polyphenolic constituents.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Phyllanthus%20emblica",
+    "photos": [
+      {
+        "id": "/images/archive/plants_20fae0d181.jpg",
+        "url": "/images/archive/plants_20fae0d181.jpg",
+        "title": "Indian gooseberry (Phyllanthus emblica syn Emblica officinalis) at Jayanti, Duars, West Bengal W Picture 045",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_gooseberry_(Phyllanthus_emblica_syn_Emblica_officinalis)_at_Jayanti,_Duars,_West_Bengal_W_Picture_045.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_72c4d50441.jpg",
+        "url": "/images/archive/plants_72c4d50441.jpg",
+        "title": "Indian gooseberry (Phyllanthus emblica syn Emblica officinalis) trunk at Jayanti, Duars, West Bengal W Picture 041",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_gooseberry_(Phyllanthus_emblica_syn_Emblica_officinalis)_trunk_at_Jayanti,_Duars,_West_Bengal_W_Picture_041.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_f6b2265f91.jpg",
+        "url": "/images/archive/plants_f6b2265f91.jpg",
+        "title": "Phyllanthus emblica L. (49547015732)",
+        "source": "https://commons.wikimedia.org/wiki/File:Phyllanthus_emblica_L._(49547015732).jpg",
+        "license": "CC BY-SA 2.0",
+        "credit": "Wikimedia Commons contributors"
+      },
+      {
+        "id": "/images/archive/plants_95c74713ed.jpg",
+        "url": "/images/archive/plants_95c74713ed.jpg",
+        "title": "Phyllanthus officinalis",
+        "source": "https://commons.wikimedia.org/wiki/File:Phyllanthus_officinalis.jpg",
+        "license": "CC BY 2.5",
+        "credit": "Wikimedia Commons contributors"
+      }
+    ],
+    "uses": "Included as the Amalaki fruit component in the project’s Triphala monograph.",
+    "karma": "",
+    "properties": {}
+  },
+  {
+    "slug": "haritaki",
+    "name": "Haritaki",
+    "english": "Chebulic myrobalan",
+    "kind": "Plant",
+    "taxon": "Terminalia chebula",
+    "family": "Combretaceae",
+    "hindi": "Harad",
+    "kannada": "Alalekayi",
+    "synonyms": "Abhaya",
+    "otherNames": {},
+    "parts": {
+      "Fruit": "Dried myrobalan fruit is a component of Triphala."
+    },
+    "identification": "Tree with broad leaves and ovoid fruits that can show pronounced longitudinal ribs when dry.",
+    "habitat": "Deciduous forest and wooded hillsides.",
+    "distribution": "Occurs in parts of India from Himalayan foothills to peninsular forests.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Triphala"
+    ],
+    "related": [],
+    "classical": [],
+    "science": [
+      {
+        "label": "PMC · Triphala composition and research review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052535/"
+      }
+    ],
+    "chemistry": "Fruit tannins include chebulagic acid, chebulinic acid and gallic acid.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Terminalia%20chebula",
+    "photos": [
+      {
+        "id": "Terminalia_Chebula_Tree_with_fruits._(Bengali_-_Horitaky).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Terminalia_Chebula_Tree_with_fruits._%28Bengali_-_Horitaky%29.jpg",
+        "title": "Terminalia chebula · fruiting branch",
+        "source": "https://commons.wikimedia.org/wiki/File:Terminalia_Chebula_Tree_with_fruits._%28Bengali_-_Horitaky%29.jpg",
+        "credit": "Salim Khandoker",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "uses": "Included as the Haritaki fruit component in the project’s Triphala monograph.",
+    "karma": "",
+    "properties": {}
+  },
+  {
+    "slug": "bibhitaki",
+    "name": "Bibhitaki",
+    "english": "Beleric myrobalan",
+    "kind": "Plant",
+    "taxon": "Terminalia bellirica",
+    "family": "Combretaceae",
+    "hindi": "Baheda",
+    "kannada": "Tarekayi",
+    "synonyms": "Vibhitaki",
+    "otherNames": {},
+    "parts": {
+      "Fruit": "One of the three fruits of Triphala."
+    },
+    "identification": "Large tree with broadly oval leaves and rounded, often velvety fruits.",
+    "habitat": "Seasonally moist tropical forests.",
+    "distribution": "Kew records the species in India, Assam, and the eastern Himalaya among other regions.",
+    "cultivation": "",
+    "regions": [],
+    "formulations": [
+      "Triphala"
+    ],
+    "related": [],
+    "classical": [],
+    "science": [
+      {
+        "label": "Kew · Distribution",
+        "url": "https://powo.science.kew.org/taxon/170982-1"
+      },
+      {
+        "label": "PMC · Triphala composition and research review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052535/"
+      }
+    ],
+    "chemistry": "Fruit constituents described in the literature include tannins and other polyphenols.",
+    "clinical": "",
+    "safety": "",
+    "toxicity": "",
+    "adverse": "",
+    "contraindications": "",
+    "interactions": "",
+    "botanicalSource": "https://powo.science.kew.org/results?q=Terminalia%20bellirica",
+    "photos": [
+      {
+        "id": "IMG_Terminalia_bellirica.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/IMG_Terminalia_bellirica.jpg",
+        "title": "Terminalia bellirica · field photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:IMG_Terminalia_bellirica.jpg",
+        "credit": "Bondita Sharma",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "uses": "Included as the Bibhitaki fruit component in the project’s Triphala monograph.",
+    "karma": "",
+    "properties": {}
+  },
+  {
+    "slug": "triphala",
+    "name": "Triphala",
+    "english": "Three-fruit formulation",
+    "kind": "Formulation",
+    "identification": "A formulation of Amalaki, Haritaki and Bibhitaki fruits.",
+    "uses": "The catalog records Triphala preparations in the historical context of wound cleansing.",
+    "parts": {
+      "Fruits": "Amalaki, Haritaki and Bibhitaki"
+    },
+    "components": [
+      "amalaki",
+      "haritaki",
+      "bibhitaki"
+    ],
+    "properties": {
+      "rasa": "Pancharasa (Kashaya dominant)",
+      "guna": "Laghu, Ruksha",
+      "virya": "Anushna-Sheeta",
+      "vipaka": "Madhura"
+    },
+    "karma": "Vrana Prakshalana, Shodhana, Ropana",
+    "formulations": [
+      "Triphala decoction",
+      "Triphala Guggulu"
+    ],
+    "classical": [
+      {
+        "label": "Chikitsasthana 1 · Historical wound care",
+        "url": "https://www.vedicsamhita.in/ayurveda/susruta/4/1?lang=en"
+      }
+    ],
+    "chemistry": "This compound preparation contains tannins and other polyphenols from the three fruit ingredients.",
+    "clinical": "The cited review centers on gastrointestinal research. It does not establish that Triphala wound washes improve surgical outcomes.",
+    "science": [
+      {
+        "label": "PMC · Triphala composition and research review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052535/"
+      }
+    ]
+  },
+  {
+    "slug": "madhu",
+    "name": "Madhu",
+    "english": "Honey",
+    "kind": "Other substances",
+    "identification": "A bee-derived substance composed primarily of sugars and water.",
+    "uses": "Honey occurs in historical wound-care descriptions.",
+    "hindi": "Shahad",
+    "kannada": "Jenutuppa",
+    "chemistry": "Predominantly fructose and glucose, with composition varying by source.",
+    "clinical": "A Cochrane review found effects varied by wound type and comparison. This evidence cannot be generalized to all wounds or honey preparations.",
+    "science": [
+      {
+        "label": "Cochrane review · Honey as a topical treatment for wounds",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25742878/"
+      }
+    ],
+    "classical": [
+      {
+        "label": "Chikitsasthana 1 · Historical wound care",
+        "url": "https://www.vedicsamhita.in/ayurveda/susruta/4/1?lang=en"
+      }
+    ],
+    "photos": [
+      {
+        "id": "Small_Honey_Jar_with_Honeycomb.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Small_Honey_Jar_with_Honeycomb.jpg",
+        "title": "Honey and honeycomb",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_Honey_Jar_with_Honeycomb.jpg",
+        "credit": "Alabama Extension",
+        "license": "CC0 1.0"
+      }
+    ]
+  },
+  {
+    "slug": "ghrita",
+    "name": "Ghrita",
+    "english": "Clarified butter",
+    "kind": "Other substances",
+    "identification": "A clarified butter preparation used in traditional formulations.",
+    "uses": "Recorded in historical wound care as an ingredient and vehicle in medicated ghrita preparations.",
+    "hindi": "Ghee",
+    "kannada": "Tuppa",
+    "formulations": [
+      "Jatyadi Ghrita"
+    ],
+    "classical": [
+      {
+        "label": "Chikitsasthana 1 · Historical wound care",
+        "url": "https://www.vedicsamhita.in/ayurveda/susruta/4/1?lang=en"
+      }
+    ],
+    "photos": [
+      {
+        "id": "Home_made_Ghee.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Home_made_Ghee.jpg",
+        "title": "Clarified butter (ghee)",
+        "source": "https://commons.wikimedia.org/wiki/File:Home_made_Ghee.jpg",
+        "credit": "Neha Sonal",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "slug": "saindhava",
+    "name": "Saindhava",
+    "english": "Rock salt",
+    "kind": "Minerals",
+    "identification": "A sodium chloride mineral substance. The photograph shows a halite specimen.",
+    "uses": "Saindhava is represented in classical surgical and pharmaceutical lists as a salt ingredient.",
+    "hindi": "Sendha namak",
+    "kannada": "Saindhava lavana",
+    "chemistry": "Halite is crystalline sodium chloride.",
+    "classical": [
+      {
+        "label": "Sutrasthana 11 · Historical material context",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_11"
+      }
+    ],
+    "photos": [
+      {
+        "id": "Clear_rock_salt_(halitite).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Clear_rock_salt_%28halitite%29.jpg",
+        "title": "Halite rock-salt specimen",
+        "source": "https://commons.wikimedia.org/wiki/File:Clear_rock_salt_%28halitite%29.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0"
+      }
+    ]
+  },
+  {
+    "slug": "lodhra",
+    "name": "Lodhra",
+    "english": "Lodh tree",
+    "kind": "Plant",
+    "taxon": "Symplocos racemosa",
+    "family": "Symplocaceae",
+    "hindi": "Lodh",
+    "kannada": "",
+    "parts": {
+      "Bark": "The bark is the commonly identified Lodhra drug."
+    },
+    "identification": "Evergreen tree with simple leaves and clusters of small pale flowers.",
+    "habitat": "Forested slopes and moist subtropical woodland.",
+    "distribution": "Recorded in parts of the Himalaya and northeastern India; Kew links provide distribution details.",
+    "uses": "Lodhra appears among substances in classical descriptions of wound treatment and control of bleeding.",
+    "classical": [
+      {
+        "label": "Classical attestations and botanical cross-reference",
+        "url": "https://www.vedicsamhita.in/ayurveda/nighantu/lodhra"
+      }
+    ],
+    "botanicalSource": "https://powo.science.kew.org/results?q=Symplocos%20racemosa",
+    "photos": [
+      {
+        "id": "Symplocos_racemosa.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Symplocos_racemosa.jpg",
+        "title": "Symplocos racemosa · lodh tree",
+        "source": "https://commons.wikimedia.org/wiki/File:Symplocos_racemosa.jpg",
+        "credit": "Satheesan.vn",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "slug": "palasha",
+    "name": "Palasha",
+    "english": "Flame of the forest",
+    "kind": "Plant",
+    "taxon": "Butea monosperma",
+    "family": "Fabaceae",
+    "hindi": "Palash",
+    "kannada": "Muttuga",
+    "parts": {
+      "Wood and other aerial parts": "The classical alkali chapter refers to the plant as a source material."
+    },
+    "identification": "Deciduous tree with three large leaflets and conspicuous orange-red flowers.",
+    "habitat": "Seasonally dry woodland and open plains.",
+    "distribution": "Widely recorded across South Asia, including much of India.",
+    "uses": "Palasha is named among the botanical materials in the historical Kshara chapter.",
+    "classical": [
+      {
+        "label": "Sutrasthana 11 · Historical alkali therapy",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_11"
+      },
+      {
+        "label": "Nighantu · Palasha",
+        "url": "https://www.vedicsamhita.in/ayurveda/nighantu/palasa"
+      }
+    ],
+    "botanicalSource": "https://powo.science.kew.org/results?q=Butea%20monosperma",
+    "related": [
+      [
+        "Kshara Karma",
+        "kshara"
+      ]
+    ],
+    "photos": [
+      {
+        "id": "Butea_monosperma_flowering,_Radhanagari.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Butea_monosperma_flowering%2C_Radhanagari.jpg",
+        "title": "Butea monosperma · flowering at Radhanagari",
+        "source": "https://commons.wikimedia.org/wiki/File:Butea_monosperma_flowering%2C_Radhanagari.jpg",
+        "credit": "Tejaswini karande",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "slug": "daruharidra",
+    "name": "Daruharidra",
+    "english": "Indian barberry",
+    "kind": "Plant",
+    "taxon": "Berberis aristata",
+    "family": "Berberidaceae",
+    "hindi": "Daruhaldi",
+    "kannada": "",
+    "parts": {
+      "Stem and root material": "Yellow plant tissues are associated with the traditional drug and its extracts."
+    },
+    "identification": "Spiny shrub with yellow flowers, oblong leaves and berry-like fruit.",
+    "habitat": "Montane scrub and forest margins.",
+    "distribution": "Kew reports a range including Himalayan regions and central India.",
+    "uses": "Daruharidra is associated with one of the botanical interpretations of Rasanjana. Classical sources vary in the origin they assign to Rasanjana.",
+    "classical": [
+      {
+        "label": "Nighantu · Rasanjana source traditions",
+        "url": "https://www.vedicsamhita.in/ayurveda/nighantu/rasanjana"
+      }
+    ],
+    "botanicalSource": "https://powo.science.kew.org/results?q=Berberis%20aristata",
+    "formulations": [
+      "Rasanjana"
+    ],
+    "science": [
+      {
+        "label": "Kew · Berberis aristata taxonomy",
+        "url": "https://powo.science.kew.org/taxon/106427-1"
+      }
+    ],
+    "photos": [
+      {
+        "id": "Berberis_aristata.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Berberis_aristata.jpg",
+        "title": "Berberis aristata · Indian barberry",
+        "source": "https://commons.wikimedia.org/wiki/File:Berberis_aristata.jpg",
+        "credit": "Microrao",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "slug": "patanga",
+    "name": "Patanga",
+    "english": "Sappanwood",
+    "kind": "Plant",
+    "taxon": "Biancaea sappan",
+    "family": "Fabaceae",
+    "hindi": "Patang",
+    "kannada": "",
+    "parts": {
+      "Heartwood": "The reddish heartwood is the traditional material associated with Patanga."
+    },
+    "identification": "Prickly shrub or small tree with finely divided leaves and yellow flowers.",
+    "habitat": "Warm tropical woodland and cultivation.",
+    "distribution": "Reported in tropical Asia and in cultivation in parts of India.",
+    "uses": "Patanga is named among substances in the traditional nasal reconstruction dressing and in historical accounts of controlling bleeding.",
+    "classical": [
+      {
+        "label": "Sutrasthana 16 · Historical dressings",
+        "url": "https://en.wikisource.org/wiki/Sushruta_Samhita,_Volume_1/Chapter_16"
+      },
+      {
+        "label": "Classical bleeding context",
+        "url": "https://www.vedicsamhita.in/ayurveda/nighantu/gairika"
+      }
+    ],
+    "botanicalSource": "https://powo.science.kew.org/results?q=Biancaea%20sappan",
+    "related": [
+      [
+        "Nasa Sandhana",
+        "nasa-sandhana"
+      ]
+    ],
+    "science": [
+      {
+        "label": "Kew · Accepted name and Caesalpinia sappan synonym",
+        "url": "https://powo.science.kew.org/taxon/481889-1"
+      }
+    ],
+    "photos": [
+      {
+        "id": "Biancaea_sappan_bunch_flower.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Biancaea_sappan_bunch_flower.jpg",
+        "title": "Biancaea sappan · flower cluster",
+        "source": "https://commons.wikimedia.org/wiki/File:Biancaea_sappan_bunch_flower.jpg",
+        "credit": "Vijayanrajapuram",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "slug": "gairika",
+    "name": "Gairika",
+    "english": "Red ochre",
+    "kind": "Minerals",
+    "hindi": "Geru",
+    "identification": "An earth pigment colored by iron oxides. Hematite is shown as an example of an iron-oxide mineral associated with red ochre.",
+    "chemistry": "Hematite is iron(III) oxide. Natural ochre can contain clay and other minerals.",
+    "uses": "Classical texts list Gairika among substances used in historical bleeding-control preparations.",
+    "classical": [
+      {
+        "label": "Classical attestations · Gairika",
+        "url": "https://www.vedicsamhita.in/ayurveda/nighantu/gairika"
+      }
+    ],
+    "photos": [
+      {
+        "id": "Hematite_(GeoDIL_number_-_1305).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hematite_%28GeoDIL_number_-_1305%29.jpg",
+        "title": "Hematite reference specimen",
+        "source": "https://commons.wikimedia.org/wiki/File:Hematite_%28GeoDIL_number_-_1305%29.jpg",
+        "credit": "GeoDIL",
+        "license": "CC0 1.0"
+      }
+    ]
+  }
+]

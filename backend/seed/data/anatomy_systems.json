@@ -1,0 +1,6 @@
+[
+  {"name": "Skeletal System", "sanskrit_name": "अस्थि संस्थान (Asthi Samsthana)", "description": "Bones and structural framework; 300 bones in Sushruta's enumeration."},
+  {"name": "Muscular System", "sanskrit_name": "पेशी संस्थान (Peshi Samsthana)", "description": "500 Peshis providing movement and protection to vessels and Marmas."},
+  {"name": "Vascular System", "sanskrit_name": "सिरा एवं धमनी (Sira & Dhamani)", "description": "Channels carrying Rakta, Vata, Pitta, and Kapha."},
+  {"name": "Nervous & Ligamentous System", "sanskrit_name": "स्नायु संस्थान (Snayu Samsthana)", "description": "900 Snayus binding joints and supporting weight."}
+]

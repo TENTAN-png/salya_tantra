@@ -1,0 +1,1171 @@
+[
+  {
+    "slug": "anguli-yantra",
+    "name": "Anguli Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "1",
+    "image": "/images/instrument-plates/anguli-yantra.webp",
+    "description": "Finger-shaped tubular form.",
+    "aliases": []
+  },
+  {
+    "slug": "arsho-yantra",
+    "name": "Arsho Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "2.1",
+    "image": "/images/instrument-plates/arsho-yantra.webp",
+    "description": "Tubular form shown in the Arsho figure.",
+    "aliases": []
+  },
+  {
+    "slug": "arsho-yantra-form-2",
+    "name": "Arsho Yantra — Form 2",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "2.2",
+    "image": "/images/instrument-plates/arsho-yantra-form-2.webp",
+    "description": "Tubular form shown in the Arsho figure.",
+    "aliases": []
+  },
+  {
+    "slug": "ashmaryaharana-yantra",
+    "name": "Ashmaryaharana Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "3",
+    "image": "/images/instrument-plates/ashmaryaharana-yantra.webp",
+    "description": "Slender curved extractor with ring handles.",
+    "aliases": [
+      "Ashmaryaharna"
+    ]
+  },
+  {
+    "slug": "basti-yantra",
+    "name": "Basti Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "4",
+    "image": "/images/instrument-plates/basti-yantra.webp",
+    "description": "Instrument with a tapered end and ring grip.",
+    "aliases": []
+  },
+  {
+    "slug": "bhringamukha-yantra",
+    "name": "Bhringamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "5",
+    "image": "/images/instrument-plates/bhringamukha-yantra.webp",
+    "description": "Hinged forceps with a beak-shaped head.",
+    "aliases": []
+  },
+  {
+    "slug": "darvyakriti-shalaka",
+    "name": "Darvyakriti Shalaka",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "6.1",
+    "image": "/images/instrument-plates/darvyakriti-shalaka.webp",
+    "description": "A rod form from the Darvyakriti Shalaka group.",
+    "aliases": [
+      "Darvyakritishalaka"
+    ]
+  },
+  {
+    "slug": "darvyakriti-shalaka-form-2",
+    "name": "Darvyakriti Shalaka — Form 2",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "6.2",
+    "image": "/images/instrument-plates/darvyakriti-shalaka-form-2.webp",
+    "description": "A rod form from the Darvyakriti Shalaka group.",
+    "aliases": []
+  },
+  {
+    "slug": "darvyakriti-shalaka-form-3",
+    "name": "Darvyakriti Shalaka — Form 3",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "6.3",
+    "image": "/images/instrument-plates/darvyakriti-shalaka-form-3.webp",
+    "description": "A rod form from the Darvyakriti Shalaka group.",
+    "aliases": []
+  },
+  {
+    "slug": "garbhashanku-yantra",
+    "name": "Garbhashanku Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "7",
+    "image": "/images/instrument-plates/garbhashanku-yantra.webp",
+    "description": "Hook-shaped end on a straight handle.",
+    "aliases": []
+  },
+  {
+    "slug": "jalodar-yantra",
+    "name": "Jalodar Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "8",
+    "image": "/images/instrument-plates/jalodar-yantra.webp",
+    "description": "Short tubular form with a flared end.",
+    "aliases": [
+      "Jalodara"
+    ]
+  },
+  {
+    "slug": "kakamukha-yantra",
+    "name": "Kakamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "9",
+    "image": "/images/instrument-plates/kakamukha-yantra.webp",
+    "description": "Crow-beak-shaped forceps.",
+    "aliases": []
+  },
+  {
+    "slug": "kankamukha-yantra",
+    "name": "Kankamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "10",
+    "image": "/images/instrument-plates/kankamukha-yantra.webp",
+    "description": "Hinged forceps with long, upturned jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "muchuti-yantra",
+    "name": "Muchuti Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "11",
+    "image": "/images/instrument-plates/muchuti-yantra.webp",
+    "description": "Short instrument with opposed pointed jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "nadi-yantra",
+    "name": "Nadi Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "12.1",
+    "image": "/images/instrument-plates/nadi-yantra.webp",
+    "description": "One of three forms grouped under Nadi on the plate.",
+    "aliases": []
+  },
+  {
+    "slug": "nadi-yantra-form-2",
+    "name": "Nadi Yantra — Form 2",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "12.2",
+    "image": "/images/instrument-plates/nadi-yantra-form-2.webp",
+    "description": "One of three forms grouped under Nadi on the plate.",
+    "aliases": []
+  },
+  {
+    "slug": "nadi-yantra-form-3",
+    "name": "Nadi Yantra — Form 3",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "12.3",
+    "image": "/images/instrument-plates/nadi-yantra-form-3.webp",
+    "description": "One of three forms grouped under Nadi on the plate.",
+    "aliases": []
+  },
+  {
+    "slug": "rikshamukha-yantra",
+    "name": "Rikshamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "13",
+    "image": "/images/instrument-plates/rikshamukha-yantra.webp",
+    "description": "Hinged instrument with broad, rounded jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "sandamsha-yantra",
+    "name": "Sandamsha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "14",
+    "image": "/images/instrument-plates/sandamsha-yantra.webp",
+    "description": "Hinged gripping instrument with diamond-shaped jaws in the drawing.",
+    "aliases": [
+      "Sadansha",
+      "Samdamsha"
+    ]
+  },
+  {
+    "slug": "shamipatra-yantra",
+    "name": "Shamipatra Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "15",
+    "image": "/images/instrument-plates/shamipatra-yantra.webp",
+    "description": "Short instrument with a rounded end.",
+    "aliases": []
+  },
+  {
+    "slug": "shalaka-yantra",
+    "name": "Shalaka Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "16.1",
+    "image": "/images/instrument-plates/shalaka-yantra.webp",
+    "description": "A rod form from the Shalaka figure.",
+    "aliases": []
+  },
+  {
+    "slug": "shalaka-yantra-form-2",
+    "name": "Shalaka Yantra — Form 2",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "16.2",
+    "image": "/images/instrument-plates/shalaka-yantra-form-2.webp",
+    "description": "A rod form from the Shalaka figure.",
+    "aliases": []
+  },
+  {
+    "slug": "sharapunka-mukha",
+    "name": "Sharapunka Mukha",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "17",
+    "image": "/images/instrument-plates/sharapunka-mukha.webp",
+    "description": "Handled instrument with a broad, angled head.",
+    "aliases": [
+      "Sharapunkha"
+    ]
+  },
+  {
+    "slug": "simhamukha-yantra",
+    "name": "Simhamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "18",
+    "image": "/images/instrument-plates/simhamukha-yantra.webp",
+    "description": "Lion-faced forceps with toothed jaws.",
+    "aliases": [
+      "Sinhamukha"
+    ]
+  },
+  {
+    "slug": "shvanamukha-yantra",
+    "name": "Shvanamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "19",
+    "image": "/images/instrument-plates/shvanamukha-yantra.webp",
+    "description": "Dog-faced forceps with dark handles.",
+    "aliases": [
+      "Svanamukha"
+    ]
+  },
+  {
+    "slug": "shanku-yantra",
+    "name": "Shanku Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "20",
+    "image": "/images/instrument-plates/shanku-yantra.webp",
+    "description": "Handled hook with a deep curved tip.",
+    "aliases": []
+  },
+  {
+    "slug": "snuhi-yantra",
+    "name": "Snuhi Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "21",
+    "image": "/images/instrument-plates/snuhi-yantra.webp",
+    "description": "Straight rod with a rounded end.",
+    "aliases": []
+  },
+  {
+    "slug": "tala-yantra",
+    "name": "Tala Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "22.1",
+    "image": "/images/instrument-plates/tala-yantra.webp",
+    "description": "A form from the two drawings labelled Tala.",
+    "aliases": []
+  },
+  {
+    "slug": "tala-yantra-form-2",
+    "name": "Tala Yantra — Form 2",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "22.2",
+    "image": "/images/instrument-plates/tala-yantra-form-2.webp",
+    "description": "A form from the two drawings labelled Tala.",
+    "aliases": []
+  },
+  {
+    "slug": "tarakshumukha-yantra",
+    "name": "Tarakshumukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "23",
+    "image": "/images/instrument-plates/tarakshumukha-yantra.webp",
+    "description": "Forceps with large curved jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "vrikamukha-yantra",
+    "name": "Vrikamukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "24",
+    "image": "/images/instrument-plates/vrikamukha-yantra.webp",
+    "description": "Wolf-faced forceps with straight handles.",
+    "aliases": []
+  },
+  {
+    "slug": "vrinaprakshalana-yantra",
+    "name": "Vrinaprakshalana Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "25",
+    "image": "/images/instrument-plates/vrinaprakshalana-yantra.webp",
+    "description": "Round reservoir with a short nozzle.",
+    "aliases": [
+      "Vranaprakshalana"
+    ]
+  },
+  {
+    "slug": "vyaghramukha-yantra",
+    "name": "Vyaghramukha Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "26",
+    "image": "/images/instrument-plates/vyaghramukha-yantra.webp",
+    "description": "Tiger-faced forceps with curled handles.",
+    "aliases": []
+  },
+  {
+    "slug": "yugmashanku-yantra",
+    "name": "Yugmashanku Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "27",
+    "image": "/images/instrument-plates/yugmashanku-yantra.webp",
+    "description": "Paired slender jaws with parallel handles.",
+    "aliases": []
+  },
+  {
+    "slug": "yonyavekshana-yantra",
+    "name": "Yonyavekshana Yantra",
+    "kind": "Yantra",
+    "source": "Numbered Yantra plate",
+    "figure": "28",
+    "image": "/images/instrument-plates/yonyavekshana-yantra.webp",
+    "description": "Hinged instrument with broad curved blades.",
+    "aliases": [
+      "Yonyavekshana"
+    ]
+  },
+  {
+    "slug": "ardhadhara-shastra",
+    "name": "Ardhadhara Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "1",
+    "image": "/images/instrument-plates/ardhadhara-shastra.webp",
+    "description": "Curved cutting blade with a thick handle.",
+    "aliases": []
+  },
+  {
+    "slug": "atimukha-shastra",
+    "name": "Atimukha Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "2",
+    "image": "/images/instrument-plates/atimukha-shastra.webp",
+    "description": "Broad blade tapering to an angular point.",
+    "aliases": []
+  },
+  {
+    "slug": "ara-shastra",
+    "name": "Ara Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "3",
+    "image": "/images/instrument-plates/ara-shastra.webp",
+    "description": "Small curved point with a bulbous handle.",
+    "aliases": []
+  },
+  {
+    "slug": "badisha-shastra",
+    "name": "Badisha Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "4",
+    "image": "/images/instrument-plates/badisha-shastra.webp",
+    "description": "Slender hook with a looped grip.",
+    "aliases": []
+  },
+  {
+    "slug": "dantashanku-shastra",
+    "name": "Dantashanku Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "5",
+    "image": "/images/instrument-plates/dantashanku-shastra.webp",
+    "description": "Diamond-shaped head on a straight shaft.",
+    "aliases": []
+  },
+  {
+    "slug": "eshani-shastra",
+    "name": "Eshani Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "6.1",
+    "image": "/images/instrument-plates/eshani-shastra.webp",
+    "description": "A separately drawn form in the Eshani figure.",
+    "aliases": [
+      "Eshani"
+    ]
+  },
+  {
+    "slug": "eshani-shastra-form-2",
+    "name": "Eshani Shastra — Form 2",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "6.2",
+    "image": "/images/instrument-plates/eshani-shastra-form-2.webp",
+    "description": "A separately drawn form in the Eshani figure.",
+    "aliases": []
+  },
+  {
+    "slug": "eshani-shastra-form-3",
+    "name": "Eshani Shastra — Form 3",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "6.3",
+    "image": "/images/instrument-plates/eshani-shastra-form-3.webp",
+    "description": "A separately drawn form in the Eshani figure.",
+    "aliases": []
+  },
+  {
+    "slug": "eshani-shastra-form-4",
+    "name": "Eshani Shastra — Form 4",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "6.4",
+    "image": "/images/instrument-plates/eshani-shastra-form-4.webp",
+    "description": "A separately drawn form in the Eshani figure.",
+    "aliases": []
+  },
+  {
+    "slug": "karapatra-shastra",
+    "name": "Karapatra Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "7",
+    "image": "/images/instrument-plates/karapatra-shastra.webp",
+    "description": "Handled blade with a serrated cutting edge.",
+    "aliases": []
+  },
+  {
+    "slug": "antarmukha-kartarika",
+    "name": "Antarmukha Kartarika",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "8.1",
+    "image": "/images/instrument-plates/antarmukha-kartarika.webp",
+    "description": "A separately drawn form in the Antarmukha Kartarika figure.",
+    "aliases": [
+      "Kartarika"
+    ]
+  },
+  {
+    "slug": "antarmukha-kartarika-form-2",
+    "name": "Antarmukha Kartarika — Form 2",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "8.2",
+    "image": "/images/instrument-plates/antarmukha-kartarika-form-2.webp",
+    "description": "A separately drawn form in the Antarmukha Kartarika figure.",
+    "aliases": []
+  },
+  {
+    "slug": "antarmukha-kartarika-form-3",
+    "name": "Antarmukha Kartarika — Form 3",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "8.3",
+    "image": "/images/instrument-plates/antarmukha-kartarika-form-3.webp",
+    "description": "A separately drawn form in the Antarmukha Kartarika figure.",
+    "aliases": []
+  },
+  {
+    "slug": "antarmukha-kartarika-form-4",
+    "name": "Antarmukha Kartarika — Form 4",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "8.4",
+    "image": "/images/instrument-plates/antarmukha-kartarika-form-4.webp",
+    "description": "A separately drawn form in the Antarmukha Kartarika figure.",
+    "aliases": []
+  },
+  {
+    "slug": "antarmukha-kartarika-form-5",
+    "name": "Antarmukha Kartarika — Form 5",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "8.5",
+    "image": "/images/instrument-plates/antarmukha-kartarika-form-5.webp",
+    "description": "A separately drawn form in the Antarmukha Kartarika figure.",
+    "aliases": []
+  },
+  {
+    "slug": "kutharika-shastra",
+    "name": "Kutharika Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "9",
+    "image": "/images/instrument-plates/kutharika-shastra.webp",
+    "description": "Axe-like head on an angled shaft.",
+    "aliases": [
+      "Kritharika Shastra",
+      "Kritaharika"
+    ]
+  },
+  {
+    "slug": "kushapatra-shastra",
+    "name": "Kushapatra Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "10",
+    "image": "/images/instrument-plates/kushapatra-shastra.webp",
+    "description": "Narrow leaf-shaped tip on a long shaft.",
+    "aliases": []
+  },
+  {
+    "slug": "mandalagra-shastra",
+    "name": "Mandalagra Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "11",
+    "image": "/images/instrument-plates/mandalagra-shastra.webp",
+    "description": "Small curved end on a slender shaft.",
+    "aliases": []
+  },
+  {
+    "slug": "mudrika-shastra",
+    "name": "Mudrika Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "12",
+    "image": "/images/instrument-plates/mudrika-shastra.webp",
+    "description": "Pointed instrument with a long flat head.",
+    "aliases": []
+  },
+  {
+    "slug": "nakha-shastra",
+    "name": "Nakha Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "13",
+    "image": "/images/instrument-plates/nakha-shastra.webp",
+    "description": "Tapered, wedge-shaped blade.",
+    "aliases": []
+  },
+  {
+    "slug": "shar-rimukha-shastra",
+    "name": "Sharārimukha Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "14",
+    "image": "/images/instrument-plates/shar-rimukha-shastra.webp",
+    "description": "Broad pointed head on a short shaft.",
+    "aliases": [
+      "Sharārimukha",
+      "Shararimukha",
+      "Shurarimukha"
+    ]
+  },
+  {
+    "slug": "suchi-shastra",
+    "name": "Suchi Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "15.1",
+    "image": "/images/instrument-plates/suchi-shastra.webp",
+    "description": "A separately drawn needle form with thread.",
+    "aliases": [
+      "Sūchī"
+    ]
+  },
+  {
+    "slug": "suchi-shastra-form-2",
+    "name": "Suchi Shastra — Form 2",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "15.2",
+    "image": "/images/instrument-plates/suchi-shastra-form-2.webp",
+    "description": "A separately drawn needle form with thread.",
+    "aliases": []
+  },
+  {
+    "slug": "suchi-shastra-form-3",
+    "name": "Suchi Shastra — Form 3",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "15.3",
+    "image": "/images/instrument-plates/suchi-shastra-form-3.webp",
+    "description": "A separately drawn needle form with thread.",
+    "aliases": []
+  },
+  {
+    "slug": "suchi-shastra-form-4",
+    "name": "Suchi Shastra — Form 4",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "15.4",
+    "image": "/images/instrument-plates/suchi-shastra-form-4.webp",
+    "description": "A separately drawn needle form with thread.",
+    "aliases": []
+  },
+  {
+    "slug": "trikurchaka-shastra",
+    "name": "Trikurchaka Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "16",
+    "image": "/images/instrument-plates/trikurchaka-shastra.webp",
+    "description": "Pointed tool with a long ferrule and rounded handle.",
+    "aliases": [
+      "Trikurchaka"
+    ]
+  },
+  {
+    "slug": "utpalapatra-shastra",
+    "name": "Utpalapatra Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "17",
+    "image": "/images/instrument-plates/utpalapatra-shastra.webp",
+    "description": "Broad leaf-shaped blade on a short shaft.",
+    "aliases": []
+  },
+  {
+    "slug": "vetasapatra-shastra",
+    "name": "Vetasapatra Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "18",
+    "image": "/images/instrument-plates/vetasapatra-shastra.webp",
+    "description": "Long, leaf-shaped point with a central ridge.",
+    "aliases": []
+  },
+  {
+    "slug": "vrihimukha-shastra",
+    "name": "Vrihimukha Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "19",
+    "image": "/images/instrument-plates/vrihimukha-shastra.webp",
+    "description": "Small oval point mounted on a short shaft.",
+    "aliases": [
+      "Vrihi Mukha"
+    ]
+  },
+  {
+    "slug": "vriddhipatra-shastra",
+    "name": "Vriddhipatra Shastra",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "20.1",
+    "image": "/images/instrument-plates/vriddhipatra-shastra.webp",
+    "description": "One of two curved blade forms shown for Vriddhipatra.",
+    "aliases": [
+      "Vridhhipatra",
+      "Vridhipatra"
+    ]
+  },
+  {
+    "slug": "vriddhipatra-shastra-form-2",
+    "name": "Vriddhipatra Shastra — Form 2",
+    "kind": "Shastra",
+    "source": "Numbered Shastra plate",
+    "figure": "20.2",
+    "image": "/images/instrument-plates/vriddhipatra-shastra-form-2.webp",
+    "description": "One of two curved blade forms shown for Vriddhipatra.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-marsh-crescent-ended-rod",
+    "name": "Agnikarma Shalaka — Marsh crescent-ended rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "1",
+    "image": "/images/instrument-plates/agnikarma-shalaka-marsh-crescent-ended-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-huntington-crescent-ended-rod",
+    "name": "Agnikarma Shalaka — Huntington crescent-ended rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "2",
+    "image": "/images/instrument-plates/agnikarma-shalaka-huntington-crescent-ended-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-upper-right-angled-rod",
+    "name": "Agnikarma Shalaka — Upper right-angled rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "3",
+    "image": "/images/instrument-plates/agnikarma-shalaka-upper-right-angled-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-huntington-right-angled-outline",
+    "name": "Agnikarma Shalaka — Huntington right-angled outline",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "4",
+    "image": "/images/instrument-plates/agnikarma-shalaka-huntington-right-angled-outline.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-marsh-angled-point-rod",
+    "name": "Agnikarma Shalaka — Marsh angled-point rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "5",
+    "image": "/images/instrument-plates/agnikarma-shalaka-marsh-angled-point-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-huntington-fork-ended-rod",
+    "name": "Agnikarma Shalaka — Huntington fork-ended rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "6",
+    "image": "/images/instrument-plates/agnikarma-shalaka-huntington-fork-ended-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-huntington-three-prong-rod",
+    "name": "Agnikarma Shalaka — Huntington three-prong rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "7",
+    "image": "/images/instrument-plates/agnikarma-shalaka-huntington-three-prong-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "agnikarma-shalaka-marsh-curled-three-prong-rod",
+    "name": "Agnikarma Shalaka — Marsh curled three-prong rod",
+    "kind": "Anushastra",
+    "source": "Ancient Agnikarma Shalakas",
+    "figure": "8",
+    "image": "/images/instrument-plates/agnikarma-shalaka-marsh-curled-three-prong-rod.webp",
+    "description": "Individually pictured rod from the supplied Agnikarma plate. The names Marsh and Huntington follow the printed labels.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-a-narrow-straight-blade",
+    "name": "Engraved Plate I — A · Narrow straight blade",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "A",
+    "image": "/images/instrument-plates/engraved-plate-i-a-narrow-straight-blade.webp",
+    "description": "Instrument marked A in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-b-broad-straight-blade",
+    "name": "Engraved Plate I — B · Broad straight blade",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "B",
+    "image": "/images/instrument-plates/engraved-plate-i-b-broad-straight-blade.webp",
+    "description": "Instrument marked B in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-c-straight-ring-handled-shears",
+    "name": "Engraved Plate I — C · Straight ring-handled shears",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "C",
+    "image": "/images/instrument-plates/engraved-plate-i-c-straight-ring-handled-shears.webp",
+    "description": "Instrument marked C in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-d-curved-ring-handled-shears",
+    "name": "Engraved Plate I — D · Curved ring-handled shears",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "D",
+    "image": "/images/instrument-plates/engraved-plate-i-d-curved-ring-handled-shears.webp",
+    "description": "Instrument marked D in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-e-angled-forceps",
+    "name": "Engraved Plate I — E · Angled forceps",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "E",
+    "image": "/images/instrument-plates/engraved-plate-i-e-angled-forceps.webp",
+    "description": "Instrument marked E in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-f-broad-flat-instrument",
+    "name": "Engraved Plate I — F · Broad flat instrument",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "F",
+    "image": "/images/instrument-plates/engraved-plate-i-f-broad-flat-instrument.webp",
+    "description": "Instrument marked F in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-g-slender-curved-blade",
+    "name": "Engraved Plate I — G · Slender curved blade",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "G",
+    "image": "/images/instrument-plates/engraved-plate-i-g-slender-curved-blade.webp",
+    "description": "Instrument marked G in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-h-broad-curved-blade",
+    "name": "Engraved Plate I — H · Broad curved blade",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "H",
+    "image": "/images/instrument-plates/engraved-plate-i-h-broad-curved-blade.webp",
+    "description": "Instrument marked H in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-i-pointed-blade-with-curved-handle",
+    "name": "Engraved Plate I — I · Pointed blade with curved handle",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "I",
+    "image": "/images/instrument-plates/engraved-plate-i-i-pointed-blade-with-curved-handle.webp",
+    "description": "Instrument marked I in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-k-flared-ended-rod",
+    "name": "Engraved Plate I — K · Flared-ended rod",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "K",
+    "image": "/images/instrument-plates/engraved-plate-i-k-flared-ended-rod.webp",
+    "description": "Instrument marked K in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-l-eye-ended-probe",
+    "name": "Engraved Plate I — L · Eye-ended probe",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "L",
+    "image": "/images/instrument-plates/engraved-plate-i-l-eye-ended-probe.webp",
+    "description": "Instrument marked L in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-m-scroll-ended-rod",
+    "name": "Engraved Plate I — M · Scroll-ended rod",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "M",
+    "image": "/images/instrument-plates/engraved-plate-i-m-scroll-ended-rod.webp",
+    "description": "Instrument marked M in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-n-spoon-ended-rod",
+    "name": "Engraved Plate I — N · Spoon-ended rod",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "N",
+    "image": "/images/instrument-plates/engraved-plate-i-n-spoon-ended-rod.webp",
+    "description": "Instrument marked N in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-o-split-footed-rod",
+    "name": "Engraved Plate I — O · Split-footed rod",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "O",
+    "image": "/images/instrument-plates/engraved-plate-i-o-split-footed-rod.webp",
+    "description": "Instrument marked O in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-p-slotted-blade-with-loop-handle",
+    "name": "Engraved Plate I — P · Slotted blade with loop handle",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "P",
+    "image": "/images/instrument-plates/engraved-plate-i-p-slotted-blade-with-loop-handle.webp",
+    "description": "Instrument marked P in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-q-double-ended-flat-instrument",
+    "name": "Engraved Plate I — Q · Double-ended flat instrument",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "Q",
+    "image": "/images/instrument-plates/engraved-plate-i-q-double-ended-flat-instrument.webp",
+    "description": "Instrument marked Q in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-r-leaf-pointed-handled-instrument",
+    "name": "Engraved Plate I — R · Leaf-pointed handled instrument",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "R",
+    "image": "/images/instrument-plates/engraved-plate-i-r-leaf-pointed-handled-instrument.webp",
+    "description": "Instrument marked R in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-s-long-curved-needle",
+    "name": "Engraved Plate I — S · Long curved needle",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "S",
+    "image": "/images/instrument-plates/engraved-plate-i-s-long-curved-needle.webp",
+    "description": "Instrument marked S in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-t-deeply-curved-needle",
+    "name": "Engraved Plate I — T · Deeply curved needle",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "T",
+    "image": "/images/instrument-plates/engraved-plate-i-t-deeply-curved-needle.webp",
+    "description": "Instrument marked T in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-v-slender-curved-needle",
+    "name": "Engraved Plate I — V · Slender curved needle",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "V",
+    "image": "/images/instrument-plates/engraved-plate-i-v-slender-curved-needle.webp",
+    "description": "Instrument marked V in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "engraved-plate-i-x-broad-curved-needle",
+    "name": "Engraved Plate I — X · Broad curved needle",
+    "kind": "Reference",
+    "source": "Engraved surgical instruments, Plate I",
+    "figure": "X",
+    "image": "/images/instrument-plates/engraved-plate-i-x-broad-curved-needle.webp",
+    "description": "Instrument marked X in the supplied engraving. The title describes its visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-loop-jaw-forceps",
+    "name": "Display case — Loop-jaw forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "1",
+    "image": "/images/instrument-plates/display-case-loop-jaw-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-short-bent-jaw-forceps",
+    "name": "Display case — Short bent-jaw forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "2",
+    "image": "/images/instrument-plates/display-case-short-bent-jaw-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-long-bent-jaw-forceps",
+    "name": "Display case — Long bent-jaw forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "3",
+    "image": "/images/instrument-plates/display-case-long-bent-jaw-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-pointed-jaw-forceps",
+    "name": "Display case — Pointed-jaw forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "4",
+    "image": "/images/instrument-plates/display-case-pointed-jaw-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-broad-rounded-jaw-forceps",
+    "name": "Display case — Broad rounded-jaw forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "5",
+    "image": "/images/instrument-plates/display-case-broad-rounded-jaw-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-profile-jaw-forceps",
+    "name": "Display case — Profile-jaw forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "6",
+    "image": "/images/instrument-plates/display-case-profile-jaw-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-curved-beak-forceps",
+    "name": "Display case — Curved-beak forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "7",
+    "image": "/images/instrument-plates/display-case-curved-beak-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "display-case-hook-beak-forceps",
+    "name": "Display case — Hook-beak forceps",
+    "kind": "Reference",
+    "source": "Photograph of an eight-instrument display",
+    "figure": "8",
+    "image": "/images/instrument-plates/display-case-hook-beak-forceps.webp",
+    "description": "This instrument is unlabelled in the supplied display photograph. Its title describes the visible jaws.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-narrow-curved-blade",
+    "name": "Metal instrument set — Narrow curved blade",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "1",
+    "image": "/images/instrument-plates/metal-instrument-set-narrow-curved-blade.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-long-tapered-blade",
+    "name": "Metal instrument set — Long tapered blade",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "2",
+    "image": "/images/instrument-plates/metal-instrument-set-long-tapered-blade.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-broad-angled-blade",
+    "name": "Metal instrument set — Broad angled blade",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "3",
+    "image": "/images/instrument-plates/metal-instrument-set-broad-angled-blade.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-pointed-triangular-blade",
+    "name": "Metal instrument set — Pointed triangular blade",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "4",
+    "image": "/images/instrument-plates/metal-instrument-set-pointed-triangular-blade.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-rounded-angular-blade",
+    "name": "Metal instrument set — Rounded angular blade",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "5",
+    "image": "/images/instrument-plates/metal-instrument-set-rounded-angular-blade.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-rounded-leaf-shaped-blade",
+    "name": "Metal instrument set — Rounded leaf-shaped blade",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "6",
+    "image": "/images/instrument-plates/metal-instrument-set-rounded-leaf-shaped-blade.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-long-straight-tongs",
+    "name": "Metal instrument set — Long straight tongs",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "7",
+    "image": "/images/instrument-plates/metal-instrument-set-long-straight-tongs.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-bent-tip-tongs",
+    "name": "Metal instrument set — Bent-tip tongs",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "8",
+    "image": "/images/instrument-plates/metal-instrument-set-bent-tip-tongs.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "metal-instrument-set-wide-offset-jaw-tool",
+    "name": "Metal instrument set — Wide offset-jaw tool",
+    "kind": "Reference",
+    "source": "Photograph of nine metal instruments",
+    "figure": "9",
+    "image": "/images/instrument-plates/metal-instrument-set-wide-offset-jaw-tool.webp",
+    "description": "This instrument is unlabelled in the supplied photograph. Its title describes the visible shape.",
+    "aliases": []
+  },
+  {
+    "slug": "curved-blade-with-wooden-handle",
+    "name": "Curved blade with wooden handle",
+    "kind": "Reference",
+    "source": "Photograph of a single curved instrument",
+    "figure": "1",
+    "image": "/images/instrument-plates/curved-blade-with-wooden-handle.webp",
+    "description": "A curved flat metal blade mounted in a wooden handle. The supplied photograph gives no instrument name.",
+    "aliases": []
+  }
+]

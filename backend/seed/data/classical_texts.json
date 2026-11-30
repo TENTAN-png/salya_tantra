@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Sushruta Samhita",
+    "author": "Acharya Sushruta (redacted by Nagarjuna)",
+    "period": "c. 6th Century BCE – 4th Century CE (Redaction)",
+    "category": "Brihat Trayi · Primary Surgical Treatise",
+    "description": "The foundational treatise of Indian surgery (Shalya Tantra) and one of the Brihat Trayi. Originally compiled by Sushruta from the teachings of Divodasa Dhanvantari at Kashi and later redacted by Nagarjuna with the addition of Uttaratantra. Organised into 186 chapters across 6 Sthanas.",
+    "sthanas": [
+      {
+        "name": "Sutrasthana",
+        "description": "46 chapters laying the theoretical and practical foundation of surgery: origin of Ayurveda, 101 Yantras, 20 Shastras, Yogya Vidhi, Trividha and Ashtavidha Shastra Karma, Kshara, Agnikarma, Jalauka, Vrana, and Nasa Sandhana.",
+        "sort_order": 1,
+        "adhyayas": [
+          {"number": 1, "name": "Vedotpatti Adhyaya", "topic_summary": "Origin of Ayurveda, lineage from Brahma to Divodasa Dhanvantari, eight branches of Ayurveda, and primacy of Shalya Tantra.", "sort_order": 1},
+          {"number": 5, "name": "Agropaharaniya Adhyaya", "topic_summary": "Preparatory requisites for surgery, Trividha Karma (Purva, Pradhana, Paschat), and Ashtavidha Shastra Karma.", "sort_order": 2},
+          {"number": 7, "name": "Yantravidhi Adhyaya", "topic_summary": "Classification, dimensions, and indications of 101 blunt instruments (Yantras) across six groups plus 24 Upayantras.", "sort_order": 3},
+          {"number": 8, "name": "Shastravacharaniya Adhyaya", "topic_summary": "Twenty sharp instruments (Shastras), edge geometry, tempering (Payana), sharpening, and Anushastras.", "sort_order": 4},
+          {"number": 9, "name": "Yogyasutriya Adhyaya", "topic_summary": "Experimental surgical training (Yogya Vidhi) on fruits, skins, and vascular stalks prior to live surgical intervention.", "sort_order": 5},
+          {"number": 11, "name": "Ksharapakavidhi Adhyaya", "topic_summary": "Definition, superiority, types (Pratisaraniya and Paniya), preparation, indications, and complications of Kshara Karma.", "sort_order": 6},
+          {"number": 12, "name": "Agnikarmavidhi Adhyaya", "topic_summary": "Thermal cauterization (Agnikarma), Dahana Upakarana, four shapes of cautery, burn grading (Dagdha Vrana), and management.", "sort_order": 7},
+          {"number": 13, "name": "Jalaukavacharaniya Adhyaya", "topic_summary": "Medicinal leech therapy: six Savisha and six Nirvisha leeches, habitat, application protocol, and post-leech care.", "sort_order": 8},
+          {"number": 16, "name": "Karnavyadhabandhavidhi Adhyaya", "topic_summary": "Ear piercing, fifteen techniques of otoplasty (Karna Sandhana), and the foundational pedicled cheek-flap rhinoplasty (Nasa Sandhana) and lip reconstruction.", "sort_order": 9},
+          {"number": 21, "name": "Vranaprashna Adhyaya", "topic_summary": "Physiology of Doshas, Shad Kriyakala (six stages of pathogenesis), and genesis of inflammation and Vrana.", "sort_order": 10},
+          {"number": 25, "name": "Ashtavidhashastrakarmiya Adhyaya", "topic_summary": "Detailed indications and technical execution of the eight surgical procedures and suture materials.", "sort_order": 11}
+        ]
+      },
+      {
+        "name": "Nidanasthana",
+        "description": "16 chapters detailing etiology, pathogenesis (Samprapti), premonitory signs, clinical features, and classification of surgical diseases such as Arsha, Ashmari, Bhagandara, Vidradhi, Granthi, Arbuda, and Bhagna.",
+        "sort_order": 2,
+        "adhyayas": [
+          {"number": 2, "name": "Arshas Nidana", "topic_summary": "Pathogenesis, six varieties, and clinical features of haemorrhoids (Arsha).", "sort_order": 1},
+          {"number": 3, "name": "Ashmari Nidana", "topic_summary": "Pathogenesis and four varieties of urinary calculi (Vataja, Pittaja, Kaphaja, Shukrashmari).", "sort_order": 2},
+          {"number": 4, "name": "Bhagandara Nidana", "topic_summary": "Pathogenesis and five classical types of fistula-in-ano (Shataponaka, Ushtragriva, Parisravi, Shambukavarta, Unmargi).", "sort_order": 3},
+          {"number": 15, "name": "Bhagna Nidana", "topic_summary": "Etiology and classification of six types of dislocations (Sandhimukta) and twelve types of bone fractures (Kanda Bhagna).", "sort_order": 4}
+        ]
+      },
+      {
+        "name": "Sharirasthana",
+        "description": "10 chapters covering embryology, osteology (300 bones), myology, vascular anatomy, the 107 Marma points, Siravyadha (venesection), and human cadaveric dissection methodology (Avagharshana).",
+        "sort_order": 3,
+        "adhyayas": [
+          {"number": 5, "name": "Sharirasankhyavyakarana Sharira", "topic_summary": "Enumeration of bodily structures and Sushruta's systematic seven-day cadaveric decomposition dissection technique.", "sort_order": 1},
+          {"number": 6, "name": "Pratyekamarmanirdesha Sharira", "topic_summary": "Comprehensive exposition of all 107 Marma points by region, structural composition, dimension, and trauma prognosis.", "sort_order": 2},
+          {"number": 8, "name": "Siravyadhavidhi Sharira", "topic_summary": "Anatomical landmarks, indications, contraindications, and technique of therapeutic venesection (Siravyadha).", "sort_order": 3}
+        ]
+      },
+      {
+        "name": "Chikitsasthana",
+        "description": "40 chapters dedicated to medical and surgical therapeutics, beginning with Dwivraniya Chikitsa (Shashti Upakrama), Bhagna, Arsha, Ashmari, Bhagandara, Granthi-Arbuda, and Nadi Vrana.",
+        "sort_order": 4,
+        "adhyayas": [
+          {"number": 1, "name": "Dwivraniya Chikitsa", "topic_summary": "Nija and Agantuja Vrana management and the sixty therapeutic wound care measures (Shashti Upakrama).", "sort_order": 1},
+          {"number": 3, "name": "Bhagna Chikitsa", "topic_summary": "Orthopaedic reduction (Anchana, Pidana, Sankshepa), splinting (Kusha), bandaging, and fracture dietetics.", "sort_order": 2},
+          {"number": 8, "name": "Bhagandara Chikitsa", "topic_summary": "Surgical excision, probing, cauterization, and Ksharasutra application in fistula-in-ano.", "sort_order": 3},
+          {"number": 17, "name": "Visarpa-Nadi-Stanaroga Chikitsa", "topic_summary": "Management of spreading cellulitis, sinus tracts (Nadi Vrana) with Ksharasutra, and breast abscess (Stana Vidradhi).", "sort_order": 4}
+        ]
+      },
+      {
+        "name": "Kalpasthana",
+        "description": "8 chapters devoted to Agada Tantra (toxicology), food and drug poisoning, metallic and plant poisons, and venomous bites.",
+        "sort_order": 5,
+        "adhyayas": [
+          {"number": 1, "name": "Annapanarakshakalpa", "topic_summary": "Detection of poisoned food and royal physician protocols for safeguarding health.", "sort_order": 1}
+        ]
+      },
+      {
+        "name": "Uttaratantra",
+        "description": "66 chapters attributed to Nagarjuna's redaction covering Shalakya Tantra (ophthalmology, ENT, dentistry), Kaumarabhritya, Kayachikitsa, and Tantrayukti.",
+        "sort_order": 6,
+        "adhyayas": [
+          {"number": 1, "name": "Aupadravika Adhyaya", "topic_summary": "Introduction to Uttaratantra and anatomy of the eye (Netra Sharira) and ocular surgery.", "sort_order": 1}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Charaka Samhita",
+    "author": "Agnivesha (redacted by Charaka & Dridhabala)",
+    "period": "c. 2nd Century BCE – 4th Century CE",
+    "category": "Brihat Trayi · Kayachikitsa & Surgical Interface",
+    "description": "The premier Brihat Trayi text of internal medicine (120 chapters, 8 Sthanas). Explicitly acknowledges the Dhanvantariya surgical school ('Dhanvantariyanam adhikarah') for operative diseases like Gulma, Ashmari, Arsha, and Shotha, and details 36 wound measures in Dwivraniya Chikitsa.",
+    "sthanas": [
+      {"name": "Sutrasthana", "description": "30 chapters of fundamental Ayurvedic philosophy, Trisutra, pharmacology, and clinical ethics.", "sort_order": 1, "adhyayas": []},
+      {"name": "Chikitsasthana", "description": "30 chapters of therapeutics including Dwivraniya Chikitsa (Ch. 25) and surgical referral principles.", "sort_order": 2, "adhyayas": []}
+    ]
+  },
+  {
+    "name": "Ashtanga Hridaya",
+    "author": "Acharya Vagbhata",
+    "period": "c. 6th–7th Century CE",
+    "category": "Brihat Trayi · Synthesis Compendium",
+    "description": "A poetic synthesis of Charaka and Sushruta Samhitas across 120 chapters in 6 Sthanas. Codifies 26 Shastras (including Kartari/scissors), Yantravidhi, Siravyadha, Shalyaharana, and Kshara-Agnikarma in Sutrasthana Ch. 25–30.",
+    "sthanas": [
+      {"name": "Sutrasthana", "description": "Chapters 25–30 cover Yantravidhi, Shastravidhi, Siravyadha, Shalyaharana, Shastrakarma, and Kshara-Agnikarma.", "sort_order": 1, "adhyayas": []}
+    ]
+  },
+  {
+    "name": "Ashtanga Sangraha",
+    "author": "Vriddha Vagbhata",
+    "period": "c. 5th–6th Century CE",
+    "category": "Brihat Trayi · Prose-Verse Compendium",
+    "description": "An extensive compendium bridging Atreya and Dhanvantari schools, preserving expanded descriptions of surgical instruments, Marma anatomy, and operative procedures.",
+    "sthanas": [
+      {"name": "Sutrasthana", "description": "40 chapters covering surgical instruments, Shastra Karma, Kshara, and Raktamokshana.", "sort_order": 1, "adhyayas": []}
+    ]
+  },
+  {
+    "name": "Kashyapa Samhita",
+    "author": "Acharya Kashyapa (Vriddha Jivaka Tantra)",
+    "period": "c. 6th Century BCE – Gupta Redaction",
+    "category": "Classical Samhita · Pediatric Surgery",
+    "description": "Preserved via the Nepal Durbar palm-leaf manuscript; addresses pediatric surgical care, aseptic umbilical cord severance (Nabhi-nala-chedana), Karnavedhana, and gentle bloodletting in infants.",
+    "sthanas": []
+  },
+  {
+    "name": "Madhava Nidana",
+    "author": "Acharya Madhavakara",
+    "period": "c. 7th–8th Century CE",
+    "category": "Laghu Trayi · Surgical Pathology",
+    "description": "Systematic diagnostic text synthesizing Sushruta's Nidanasthana for Vrana, Vidradhi, Arsha, Bhagandara, Ashmari, Granthi, Arbuda, and Bhagna.",
+    "sthanas": []
+  },
+  {
+    "name": "Nibandha Sangraha",
+    "author": "Acharya Dalhana",
+    "period": "c. 12th Century CE",
+    "category": "Classical Commentary · Sushruta Samhita",
+    "description": "The sole surviving complete Sanskrit commentary on the entire Sushruta Samhita. Dalhana clarifies obscure instrument dimensions (Angula pramana), anatomical terms, botanical identifications, and textual variants (Pathabheda).",
+    "sthanas": []
+  },
+  {
+    "name": "Nyayachandrika Panjika",
+    "author": "Acharya Gayadasa",
+    "period": "c. 11th Century CE",
+    "category": "Classical Commentary · Nidanasthana",
+    "description": "Scholarly Sanskrit commentary on Sushruta Samhita Nidanasthana, renowned for applying rigorous Nyaya logical analysis to surgical disease pathogenesis and differential diagnosis.",
+    "sthanas": []
+  },
+  {
+    "name": "Bhanumati Commentary",
+    "author": "Acharya Chakrapanidatta",
+    "period": "c. 11th Century CE",
+    "category": "Classical Commentary · Sutrasthana",
+    "description": "Foundational Bengal-school commentary on Sushruta Samhita Sutrasthana, frequently cited by Dalhana alongside Jeijjata.",
+    "sthanas": []
+  },
+  {
+    "name": "A Comprehensive History of Medicine in Ancient India",
+    "author": "P. V. Sharma / G. D. Singhal (Sushruta Series)",
+    "period": "Modern Academic Reference (20th–21st Century)",
+    "category": "Modern Textbook · Surgical Translation",
+    "description": "Standard modern academic reference editions providing critical Sanskrit text, English translation, historical instrument correlations, and clinical commentary on the Sushruta Samhita.",
+    "sthanas": []
+  },
+  {
+    "name": "Shalya Tantra Clinical & Research Compendium",
+    "author": "CCRAS / National Commission for Indian System of Medicine",
+    "period": "Contemporary Evidence Reference",
+    "category": "Research Reference · Clinical Studies",
+    "description": "Modern peer-reviewed guidelines, Ksharasutra standardization protocols, and clinical trial compendia validating Shalya Tantra interventions.",
+    "sthanas": []
+  }
+]
