@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     PROJECT_NAME: str = "SUSHRUTA"
     API_V1_PREFIX: str = "/api"
 
-    DATABASE_URL: str = "sqlite:///./sushruta.db"
+    DATABASE_URL: str = "postgresql://postgres:postgres@localhost:5432/sushruta"
 
     SECRET_KEY: str = "sushruta-secret-key-change-in-production"
     ALGORITHM: str = "HS256"

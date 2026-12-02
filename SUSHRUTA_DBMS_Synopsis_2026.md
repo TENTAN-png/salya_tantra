@@ -30,13 +30,13 @@
 - **Global Search & Comparative Tools:** Cross-entity full-text search (`/api/search`), side-by-side instrument comparison (`/instruments/compare`), an interactive **DBMS Relation Graph** (`/relations`), and an **Indian Geographical Heritage Atlas** (`/heritage`).
 
 ### **4. Relational Database Structure**
-The application persists structured domain data across **36 normalized tables** (SQLAlchemy 2.0 / SQLite dev, PostgreSQL-ready):
+The application persists structured domain data across **36 normalized tables** (SQLAlchemy 2.0 / PostgreSQL):
 - **Core Entities:** `users`, `categories`, `topics`, `classical_texts`, `sthanas`, `adhyayas`, `shlokas`, `instruments`, `instrument_images`, `procedures`, `procedure_steps`, `diseases`, `disease_categories`, `medicines`, `formulations`, `acharyas`, `timeline_events`, `anatomy_systems`, `anatomy_structures`, `marma_points`, `research_papers`, `media_items`.
 - **User & Activity Tables:** `bookmarks`, `collections`, `collection_items`, `recent_views`.
 - **Many-to-Many (M:M) Junction Tables:** `instrument_procedures`, `disease_instruments`, `disease_medicines`, `disease_procedures`, `procedure_medicines`, `research_topics`, `research_diseases`, plus `topic_relationships` and `topic_references`.
 
 ### **5. RDBMS / NoSQL Integration**
-- **RDBMS Layer (SQLite / PostgreSQL):** Stores all strongly typed, normalized entities, foreign-key hierarchies (*Text → Sthana → Adhyaya → Shloka*), M:M clinical relationships, and user authentication/bookmarks with ACID integrity.
+- **RDBMS Layer (PostgreSQL):** Stores all strongly typed, normalized entities, foreign-key hierarchies (*Text → Sthana → Adhyaya → Shloka*), M:M clinical relationships, and user authentication/bookmarks with ACID integrity.
 - **NoSQL / Document-Oriented Layer:** Semi-structured and variable-schema attributes—such as disease subtype arrays (`bheda` JSON column in `diseases`), regional plant name dictionaries (`regional_names` JSON in `medicines`), formulation ingredient lists (`ingredients` JSON in `formulations`), and external Wikimedia Commons image manifests (`wikimedia_images.json`, `procedure_images.json`)—are stored as **JSON documents** alongside client-side `localStorage` personal study notes (`sushruta_note_<id>`), seamlessly joined with RDBMS records at the FastAPI serialization layer.
 
 ### **6. Societal Concern**
